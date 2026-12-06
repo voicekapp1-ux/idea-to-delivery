@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.2.3-2f6fde" alt="Version 0.2.3">
+  <img src="https://img.shields.io/badge/version-0.2.4-2f6fde" alt="Version 0.2.4">
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-d97757" alt="Claude Code plugin">
   <img src="https://img.shields.io/badge/skills-9-58cc8c" alt="9 skills">
   <img src="https://img.shields.io/badge/tools-23-94b6e6" alt="23 tools">
