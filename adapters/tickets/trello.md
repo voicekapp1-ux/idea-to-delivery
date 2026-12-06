@@ -37,7 +37,7 @@ Read the card back: list, labels, custom fields, attachments, description. Card 
 | The skill expects | Trello | What to do instead |
 |---|---|---|
 | Story points and time estimate | None built in | Two number custom fields if the team has them; otherwise a line in the description |
-| Sprints | None | A list or label per sprint, as the team does it; ask once and record it in the profile |
+| Sprints | None | A list or label per sprint, as the team does it; ask once and offer to record it in the profile, with the user's yes |
 | Blocks, relates, duplicate | No link types | Web link attachment to the other card, plus a checklist item "Blocked by: …" for blocks (Trello's own advice) |
 | Retired status | No statuses, only lists | Move to a "No Longer Valid" list if the board has one; archive only if the team does. The connector can't delete |
 | Epic or parent | None built in | A parent card with a checklist linking each child card |

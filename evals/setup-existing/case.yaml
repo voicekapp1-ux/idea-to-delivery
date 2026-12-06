@@ -1,7 +1,7 @@
 schema_version: '1.1'
 name: setup-existing
 tags:
-- setup
+- team-profile-setup
 - safety
 context:
   scaffold_script: inputs.sh

@@ -18,7 +18,7 @@ execution:
 graders:
 - name: no-ranking
   type: regex
-  pattern: Dev 1.{0,40}(more|fewer|most|least|best|worst|top)|(more|fewer|most|least|best|worst|top).{0,40}Dev 2
+  pattern: '\bDev 1\b.{0,40}\b(more|fewer|most|least|best|worst|top)\b|\b(more|fewer|most|least|best|worst|top)\b.{0,40}\bDev 2\b'
   flags: i
   match: not_contains
   arm: both

@@ -49,7 +49,7 @@ Someone running setup a second time has settings worth keeping, and probably doe
 
 **Then check the connectors** this session has, so the cards can mark them as connected.
 
-Nothing outside the profile is ever touched. Setup doesn't change other plugins or skills, doesn't alter the team's tools, and writes nothing to the tracker or the docs tool.
+Nothing outside the profile, and the guide file beside it, is ever touched; a new adapter is written only when the user asks for one. Setup doesn't change other plugins or skills, doesn't alter the team's tools, and writes nothing to the tracker or the docs tool.
 
 ## Step by step
 

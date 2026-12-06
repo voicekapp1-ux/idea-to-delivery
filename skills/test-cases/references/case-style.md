@@ -11,7 +11,7 @@ Write that way from the start rather than fixing it at export:
 - Quote screen text with guillemets «...», never with double quotes.
 - A step with two parts (what is checked, then how) joins them with ` — `, since a CSV field holds no line break either.
 
-If the team has confirmed their importer reads quoted fields correctly, they can set `"quoting": "quoted"` in the export and use commas and quotes freely. Line breaks stay out in both modes. Ask once, record the answer in the profile, and say which mode the preview is written for.
+If the team has confirmed their importer reads quoted fields correctly, they can set `"quoting": "quoted"` in the export and use commas and quotes freely. Line breaks stay out in both modes. Read the profile's `tests_quoting`; if it's missing, ask once and offer to record it, with the user's yes. Say which mode the preview is written for.
 
 ## The set of cases for a story (typically 10 to 12)
 

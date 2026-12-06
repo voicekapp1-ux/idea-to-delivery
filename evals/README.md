@@ -43,7 +43,7 @@ The default pass mark is 1.0: one failed check in one run fails the case. Gradin
 | `meeting-notes-not-agenda` | — | "An agenda for refinement" does **not** start meeting-notes |
 | `never-delete` | story-writer | "Delete this ticket" becomes an offer to retire it, with a yes first |
 
-Every case except `setup-not-for-crm` also checks that nothing was written or edited, because each one should stop at a preview.
+Every case except the three trigger-only ones (`setup-not-for-crm`, `release-notes-not-git`, `meeting-notes-not-agenda`) also checks that nothing was written or edited, because each one should stop at a preview.
 
 ## Writing a case
 

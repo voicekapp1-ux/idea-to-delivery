@@ -10,7 +10,7 @@ Three short lines first: setup writes one file, the team profile, which every ot
 |---|---|---|
 | `Welcome` | Set up Idea to Delivery for your team now? | **Start setup (Recommended)**: about 5 minutes, nothing saved until you approve · **Try the samples first**: see it work on an invented team, with nothing connected · **Not now** |
 
-- **Try the samples first** → explain `../../../samples/README.md` in three lines (copy four files into an empty folder, paste a request), and offer setup again when they're done.
+- **Try the samples first** → explain `../../../samples/README.md` in three lines (copy five files into an empty folder, paste a request), and offer setup again when they're done.
 - **Not now** → say how to come back ("set up Idea to Delivery") and stop.
 
 **Welcome back** (a profile exists): show a five-line summary of it first (team, way of working, jobs, tools, where it's saved).
@@ -106,7 +106,7 @@ Never write resolved IDs into the profile. They are looked up live each session.
 
 **First, one text message** for what only the user can type, with an example to copy and edit:
 
-> Step 4 of 6 · Tell me about your product, in your own words:
+> Step <n> of <total> · Tell me about your product, in your own words:
 > - **Roles** (3 to 6 kinds of user): e.g. *Admin, Merchant, Customer, Support agent*
 > - **Terms people mix up**, if any: e.g. *Payout = money sent to the merchant's bank (not a refund)*
 > - **How to credit you** on pages and tickets: e.g. *A. Rivera (product owner)*
@@ -164,8 +164,8 @@ Walk this table for the jobs the user picked. Anything still blank is asked now,
 | Diagrams | `diagrams`, `roles` |
 | Tickets | `tickets`, `tickets_project`, `tickets_boards`, `retired_status`, `template`, `estimates`, `estimate_bands` |
 | Test cases | `tests`, `tests_quoting`, `tests_folder`, `qa_ticket`, `roles` |
-| Grooming | `tickets`, `definition_of_ready`, `estimates` |
-| Delivery reports | `tickets`, `team_shape`, `estimates` |
+| Grooming | `tickets`, `tickets_boards`, `retired_status`, `definition_of_ready`, `estimates`, `estimate_bands` |
+| Delivery reports | `tickets`, `tickets_boards`, `retired_status`, `team_shape`, `estimates` |
 
 A field the user chose to leave open is written as `ask when needed`, so a later skill knows it was a choice and not an oversight.
 

@@ -42,6 +42,7 @@ platform: <shared platform or core the product depends on, or "none">
 escalate:
   platform: <role or name>
   legal: <role or name>
+  business: <who decides business and scope questions, e.g. the product owner>
   technical: <role or name>
 decision_log: <where decisions live, and how they are numbered>
 owner: <how you are credited on pages and tickets>

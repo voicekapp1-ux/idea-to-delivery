@@ -19,7 +19,7 @@ Keeps a board's backlog healthy: the next sprints are ready to build, the rest i
 
 ## Get the backlog
 
-- Board: the one the user names, or the profile's default.
+- Board: the one the user names; otherwise the only board in the profile's `tickets_boards`. Several boards → ask.
 - Pull every item that isn't done, in rank order, with: summary, status, type, estimate, sprint, parent, labels, created, updated, links, description.
 - List the live sprints (active, then future).
 - For more than about 30 items, save the results to a file and work through them in code; don't page them through the conversation.
@@ -62,3 +62,4 @@ Estimates come from the team; the bands only check them. Everyone estimates at o
 3. **Proposed changes:** retire, merge, split, re-estimate, relink, move. Each with the reason and the keys. Nothing is applied until the user confirms by number; then each change follows story-writer's flow, with other tickets affected listed.
 4. **Buckets:** Now (ready) · Next (roughly defined) · Later (directional) · Icebox (parked, revisit quarterly) · Won't do (reason noted).
 5. **Session agenda** for the next refinement, with the questions to settle and who should answer them.
+6. **Hand-offs:** a story unclear at the business level → requirements-analysis; a readiness gap that is an unconfirmed belief → assumption-mapping; confirmed changes → story-writer's flows.

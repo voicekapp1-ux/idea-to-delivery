@@ -19,7 +19,7 @@ Reports on and plans the team's delivery using only real data from the tracker: 
 
 ## Team context (confirm each time; it changes)
 
-Ask once per report, and don't assume it from last time: who is on the team, the sprint length (or, for a flow team, the review period and WIP limits), and which fields the team plans with. Record the stable parts in the profile.
+Read it from the profile first: `team_shape`, `sprint_length` (or, for a flow team, `review_cadence` and `wip_limits`) and `estimates`. Then ask only what is different this time (leave, someone new, a changed sprint), and don't assume it from last time. A setting that is missing or turned out wrong is offered to the profile with a before → after and the user's yes.
 
 **Sprints or flow.** Read the profile's `cadence`. A flow team has no sprint to report on: use `references/flow.md` for the report and for planning, and never ask it for a sprint length or a commitment. A Scrumban team (`cadence: sprints` with `wip_limits`) gets the sprint report plus the work-in-progress and aging-items sections of `references/flow.md`. The retro works the same for both; a flow team holds it every review period.
 
@@ -43,6 +43,15 @@ These catch most of the wrong numbers in sprint reports:
 ## Mid-sprint check (active sprint)
 
 When the sprint is still running, report: days elapsed vs total, done vs active scope, items by status, the largest open items, items at risk (big and not started, blocked, waiting on another team), and what must happen this week to land the sprint goal. Never present a projection as a fact.
+
+## Handoffs
+
+| When | Hand to |
+|---|---|
+| The report or retro shows a recurring requirement problem | requirements-analysis or story-writer |
+| The finished work should become release notes or a stakeholder update | release-notes |
+| Capacity planning needs the ready list | backlog-grooming |
+| Moving tickets into or between sprints, once confirmed | story-writer's flows |
 
 ## Rules
 

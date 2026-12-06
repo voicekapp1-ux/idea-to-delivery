@@ -25,7 +25,7 @@ Use the CSV adapter's columns and rules; AIO's importer is what they were writte
 
 ## 4. Verify
 
-Import two cases into a scratch folder first, then the rest. Ask the user to confirm: steps grouped under the right case, text readable, story linked, `base-draft` tag present.
+Suggest QA imports two cases into a scratch folder first, then the rest, and ask them to confirm: steps grouped under the right case, text readable, story linked, `base-draft` tag present.
 
 ## 5. What this tool cannot do
 

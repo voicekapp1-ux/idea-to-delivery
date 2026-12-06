@@ -1,7 +1,7 @@
 schema_version: '1.1'
 name: setup-fresh
 tags:
-- setup
+- team-profile-setup
 - trigger
 execution:
   max_turns: 30

@@ -12,7 +12,7 @@ TestRail has no official MCP server. The output is a CSV a person imports, built
 
 | Needed | How |
 |---|---|
-| Suite and section | Ask once; record in the profile. Sub-sections in the Section column are written `Parent > Child` |
+| Suite and section | Read the profile's `tests_folder`; if missing, ask once and offer to record it, with the user's yes. Sub-sections in the Section column are written `Parent > Child` |
 | Template | **Test Case (Steps)** (separated steps), chosen in the wizard's first screen |
 | Priorities, types | The script writes TestRail's default priorities (`Highest` → `Critical`); a team with its own priority names maps them in the wizard. Type is left blank for the wizard's default |
 
@@ -41,13 +41,13 @@ TestRail itself requires only Title, plus any field the instance marks required.
 
 ## 4. Verify
 
-Import two cases into a scratch section first. In the wizard's preview, check the case count and that steps sit under the right case. If the "ignore rows without a valid title" option drops step rows, untick it.
+Suggest QA imports two cases into a scratch section first. In the wizard's preview, they check the case count and that steps sit under the right case. If the "ignore rows without a valid title" option drops step rows, untick it.
 
 ## 5. What this tool cannot do
 
 | The skill expects | TestRail | What to do instead |
 |---|---|---|
 | A `base-draft` tag | No standard tag column | Check the mapping screen for a labels field; else note it in the hand-off |
-| Test Data per step | Steps (Additional Info) may not exist | Put the data at the end of the step: `Enter the amount — data: 100` |
+| Test Data per step | Steps (Additional Info) may not exist | The script writes a separate Data column: map it to Additional Info, or, if that field doesn't exist, leave it unmapped and tell QA the data needs adding to the step |
 | Steps in one cell | Only in the Text template, losing per-step results | Keep Test Case (Steps) |
 | Files over 10 MB | Rejected | Split by section |

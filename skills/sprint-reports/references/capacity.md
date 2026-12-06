@@ -4,7 +4,7 @@
 
 Ask, don't assume:
 
-- Who is on the team this sprint, and each person's days off (leave, public holidays, training).
+- Who is on the team this sprint (start from the profile's `team_shape`), and each person's days off (leave, public holidays, training).
 - Focus hours per day (a common default is 6 of 8; the user decides).
 - Time reserved for support, bug fixing or meetings.
 

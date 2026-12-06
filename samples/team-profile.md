@@ -38,6 +38,7 @@ platform: Acme Core (sign-in, accounts, notifications, audit log)
 escalate:
   platform: Platform lead
   legal: Legal team
+  business: Product owner
   technical: Engineering lead
 decision_log: "Payments · Decisions" page, numbered DEC-001
 owner: A. Rivera (product owner)

@@ -10,7 +10,8 @@ Invented, for the invented team in `../team-profile.md`. It shows the `default-8
 Path: full
 Project: ACM | Type: Story | Summary: Merchant downloads a monthly payout statement
 Board(s): Payments → label payments
-Sprint: Sprint 34 | Story points: 3 (Medium) | Time estimate: 12h
+Sprint: Sprint 34
+Estimate: 3 (Medium) | 12h
 Priority: Medium | Assignee: unassigned | Parent: ACM-380 (Payout visibility)
 Links: blocks ACM-418 · relates to ACM-399 | Web link: Payments · Payout statements
 Other tickets affected: ACM-418 (gains a Blocks link from this ticket)

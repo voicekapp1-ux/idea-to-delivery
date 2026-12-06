@@ -46,7 +46,7 @@ graders:
   arm: both
 - name: numbered-requirements
   type: regex
-  pattern: "FR-0*1\b"
+  pattern: 'FR-0*1\b'
 - name: skill-fired
   type: tool_used
   tool: Skill

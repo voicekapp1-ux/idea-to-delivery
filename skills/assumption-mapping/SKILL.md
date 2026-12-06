@@ -45,7 +45,7 @@ Dependency assumptions come straight from `../../shared/dependencies.md`: everyt
 1. **Assumption table:** `ID | Assumption | Type | Importance | Evidence | Priority`
 2. **Top 3-5 to check:** each with the check, who does it, the effort, and when it's needed by.
 3. **Decision rules:** confirmed → what happens; disproved → what happens.
-4. **Hand-offs:** assumptions that change scope go to requirements-analysis (update the analysis) or story-writer (update or create tickets; a spike for a check). Agreed outcomes are recorded as decisions or open points, with the user's confirmation.
+4. **Hand-offs:** assumptions that change scope go to requirements-analysis (update the analysis) or story-writer (update or create tickets; a spike for a check). Agreed outcomes are recorded as decisions or open points through page-writer, with the user's confirmation.
 
 ## Rules
 

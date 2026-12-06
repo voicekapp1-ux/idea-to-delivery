@@ -4,7 +4,7 @@
 
 ## 1. Connect
 
-Same Atlassian connector as the docs adapter. Before the first whiteboard write in a task, load the format guide through `executeRead` with name `getContentFormatGuide` and inputs `{toolName: "createConfluenceWhiteboard"}` (or `updateConfluenceWhiteboard`), and follow it: it defines the shape, connector and sticky elements a whiteboard accepts.
+Same Atlassian connector as the docs adapter (no connector → `mermaid.md`, and say so in the preview). Before the first whiteboard write in a task, load the format guide through `executeRead` with name `getContentFormatGuide` and inputs `{toolName: "createConfluenceWhiteboard"}` (or `updateConfluenceWhiteboard`), and follow it: it defines the shape, connector and sticky elements a whiteboard accepts.
 
 ## 2. Resolve live
 

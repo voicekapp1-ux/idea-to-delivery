@@ -21,6 +21,8 @@ Shared by every skill in this plugin. Each skill adds its own detail; none may w
 
 Every skill reads the team's settings before it starts: which tools, which template, which roles, which estimates. See `team-profile.md`. No profile yet → run the `team-profile-setup` skill first.
 
+**No skill changes the profile silently.** A setting that is missing or turns out wrong is offered to the profile with a before → after and the user's yes, like any other write.
+
 ## Handoffs between skills
 
 Each skill does one job and hands the next step to the skill that owns it. Offer the handoff; don't do the other skill's job inline.
@@ -28,21 +30,25 @@ Each skill does one job and hands the next step to the skill that owns it. Offer
 | From | When | Hand to |
 |---|---|---|
 | requirements-analysis | Findings are agreed and ready to build | story-writer (tickets) |
-| requirements-analysis | A specification or traceability matrix should live on a page | page-writer |
 | requirements-analysis | A finding rests on an untested belief | assumption-mapping |
-| requirements-analysis | Findings should live on a page | page-writer |
+| requirements-analysis | Findings, a specification or a traceability matrix should live on a page | page-writer |
 | requirements-analysis | A process map or scenario needs a diagram | diagram-builder |
 | assumption-mapping | A validated assumption changes scope | requirements-analysis or story-writer |
 | story-writer | A ticket change makes a source page out of date | page-writer (update the page, as a draft) |
 | story-writer | A story is agreed and QA needs cases for it | test-cases |
+| story-writer | A story that already has cases changed, so the cases may need redrafting | test-cases |
+| story-writer | An open belief sits behind a ticket (platform behaviour, an integration, a legal point) | assumption-mapping, or a spike ticket |
 | page-writer | A page holds agreed stories | story-writer |
+| page-writer | Findings on the page need analysis first | requirements-analysis |
 | page-writer | A page section needs a new or updated diagram | diagram-builder |
 | diagram-builder | A saved diagram must be linked or versioned on its page | page-writer |
 | test-cases | Writing cases shows a rule is missing or unclear | requirements-analysis or story-writer |
+| test-cases | The CSV should be attached to the story or the QA sub-task | story-writer (preview, then a yes) |
 | backlog-grooming | A proposed change is confirmed (estimate, split, link, retire) | story-writer's flows |
 | backlog-grooming | A story is unclear at the business level, not just badly written | requirements-analysis |
 | backlog-grooming | A readiness gap is an unconfirmed belief | assumption-mapping |
 | sprint-reports | Capacity planning needs the ready list | backlog-grooming |
+| sprint-reports | Moving tickets into or between sprints is confirmed | story-writer's flows |
 | sprint-reports | The retro or report shows a recurring requirement problem | requirements-analysis or story-writer |
 | sprint-reports | The finished work should become release notes or a stakeholder update | release-notes |
 | release-notes | A shipped ticket's description is missing or doesn't say what changed for users | story-writer |
@@ -53,6 +59,7 @@ Each skill does one job and hands the next step to the skill that owns it. Offer
 | meeting-notes | A belief was voiced in the meeting but not confirmed | assumption-mapping |
 | meeting-notes | Decisions should go in the log, or a meeting or feature page needs updating | page-writer |
 | meeting-notes | A process was sketched in the meeting | diagram-builder |
+| team-profile-setup | The first win: notes to turn into a ticket, or a document to analyse | story-writer, or requirements-analysis |
 | any | Results should live in the team's docs tool | page-writer (draft first; published on the user's word) |
 
 ## Output style

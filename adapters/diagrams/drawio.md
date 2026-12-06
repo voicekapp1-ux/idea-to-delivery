@@ -6,7 +6,7 @@ Interactive diagrams drawn in chat, which the user can open in draw.io or export
 
 ## 1. Connect
 
-Needs the draw.io connector: `get_drawio_reference`, `create_diagram`, `create_semantic_diagram`, `search_shapes`.
+Needs the draw.io connector: `get_drawio_reference`, `create_diagram`, `create_semantic_diagram`, `search_shapes`. No connector → `mermaid.md`, and say so in the preview.
 
 Call `get_drawio_reference` once per conversation and per format (`xml` or `mermaid`) before the first diagram.
 

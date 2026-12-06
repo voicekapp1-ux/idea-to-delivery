@@ -8,7 +8,7 @@ Many flow teams don't estimate; they keep items small enough that counting them 
 
 ## The default bands
 
-Teams start here and adjust. Once a team changes a band, record it in the profile.
+Teams start here and adjust. **Use the profile's `estimate_bands` when it sets the team's own**; otherwise these defaults. When a team changes a band, offer to record it in the profile, with the user's yes.
 
 | Points | Complexity | Focus hours | Timeframe | Example |
 |---|---|---|---|---|
@@ -23,7 +23,7 @@ T-shirt sizes map to the same rows: XS=1, S=2, M=3, L=5, XL=8.
 ## Rules
 
 - **Suggesting:** when the user doesn't know, compare the scope to the examples and pick the closest band. Suggest points and a time inside that band, in hours. Label both "suggested", with the band name.
-- **Points only:** suggest a time inside that band. **Time only:** suggest the band that contains it.
+- **Only points given, and the team uses `points+time`:** suggest a time inside that band. A team on `points` alone gets no time. **Time only:** suggest the band that contains it.
 - **Consistency check:** convert time to hours (1d = 8h, 1w = 40h). If it falls outside the band for the given points, keep the user's values and flag it under Gaps, e.g. "3 points usually means 8-16h; you gave 3d (24h), which fits 5." Bands share their edges, so a value on a boundary is fine.
 - **Non-standard points:** keep them, flag them.
 - **Too big:** at 8 points, or over about 40h, add to Gaps: "This is 8+ points; the usual rule is to split it." Offer a split (`splitting.md`). Still create it as one ticket if the user confirms.

@@ -12,7 +12,7 @@ Nothing to connect. Build the file with `../../skills/test-cases/scripts/build_t
 
 ## 2. Resolve live
 
-Ask once, the first time: which columns the team's tool expects, and the folder or suite the cases belong to. Record the answer in the profile.
+Read the folder or suite from the profile's `tests_folder`. Ask once, the first time, which columns the team's tool expects. Offer to record anything new in the profile, with the user's yes.
 
 ## 3. Do the job
 
@@ -43,7 +43,7 @@ Strict is the default because some importers mangle quoted fields, and a file th
 
 ## 4. Verify
 
-The script prints the case count, step-row count and column count. For a new team or after a column change, import two cases into a scratch folder first and check: steps grouped under the right case, text readable, story linked, tag present.
+The script prints the case count, step-row count and column count. For a new team or after a column change, suggest QA imports two cases into a scratch folder first and checks: steps grouped under the right case, text readable, story linked, tag present.
 
 ## 5. What this tool cannot do
 

@@ -40,7 +40,7 @@ Wizard settings: File Encoding UTF-8, delimiter comma, "This row contains the fi
 
 ## 4. Verify
 
-Import two cases into a scratch folder; read the Results stage warnings. Check steps grouped under one case, Coverage linked, labels set.
+Suggest QA imports two cases into a scratch folder and reads the Results stage warnings, checking steps grouped under one case, Coverage linked, labels set.
 
 ## 5. What this tool cannot do
 

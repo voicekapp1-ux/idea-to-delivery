@@ -8,7 +8,7 @@ For a team whose profile says `cadence: flow`. There is no commitment to measure
 - Every item in progress now, with the date it started.
 - Status history (the changelog) for both. Pull it once, save it to a file, and compute in code.
 
-**Started** is the first move into the first in-progress column the team names (ask once, record it in the profile as part of `wip_limits` or the board notes). Creation is not a start: an item that waited six weeks in the backlog hadn't started. **Finished** is the first move into a done status. Retired items (`retired_status`) are not finished: leave them out of every measure, and count them separately.
+**Started** is the first move into the first in-progress column the team names (the profile's `wip_limits` names it; if it's missing, ask once and offer to record it there, with the user's yes). Creation is not a start: an item that waited six weeks in the backlog hadn't started. **Finished** is the first move into a done status. Retired items (`retired_status`) are not finished: leave them out of every measure, and count them separately.
 
 ## Measures
 

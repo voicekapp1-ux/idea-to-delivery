@@ -72,7 +72,7 @@ Then ask: "Write the CSV?"
 ### 5. Write and check the file
 
 - Build it with `scripts/build_test_csv.py` from the agreed cases (JSON in, CSV out); the script refuses a file most importers would reject.
-- Set `"format"` from the profile's `tests`: `testrail` or `zephyr` for those tools, `csv` (the default) for everything else, AIO and Xray included. Pass the profile's `tests_folder` as `"folder"`; the script converts it to the tool's own path form.
+- Set `"format"` from the profile's `tests`: `testrail` or `zephyr` for those tools, `csv` (the default) for everything else, AIO and Xray included. Pass the profile's `tests_folder` as `"folder"`; the script converts it to the tool's own path form. Pass the profile's `tests_quoting` as `"quoting"`.
 - Run it with the first Python that works: `python3`, `python`, `py -3` (Windows), `uv run python`. On Windows, a `python3` or `python` that answers "Python was not found" is the Microsoft Store placeholder, not Python; try the next one.
 - **No Python at all:** don't stop, and don't ask the user to install anything. Write the CSV yourself, following every rule in `../../adapters/tests/csv.md` (step 3), then check it as the script would: the same number of fields on every row, no character the mode forbids, a step and an expected result on every step row, UTF-8 without BOM, LF line endings. Say in the reply that the file was built without the script's check, and recommend the two-case scratch import before the real one.
 - Name it `<KEY>-test-cases.csv` and give it to the user: send it where the session can send files, otherwise say exactly where it was written.

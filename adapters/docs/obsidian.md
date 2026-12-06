@@ -4,7 +4,7 @@ Requirement pages as notes in an Obsidian vault, and the vault's meeting and wor
 
 **Status:** beta — written from an Obsidian connector's tool descriptions and problems found in real vaults, not yet run end to end with this plugin.
 
-**Whose vault?** A vault is often one person's. Pages there are working notes the team can't see, unless the vault is shared (Obsidian Sync, a git repository, a shared drive). Ask once, and record it in the profile: a personal vault suits drafts and analysis; pages the whole team must read belong in a shared vault or a shared docs tool.
+**Whose vault?** A vault is often one person's. Pages there are working notes the team can't see, unless the vault is shared (Obsidian Sync, a git repository, a shared drive). Ask once, and offer to record it in the profile (with the user's yes): a personal vault suits drafts and analysis; pages the whole team must read belong in a shared vault or a shared docs tool.
 
 ## 1. Connect
 

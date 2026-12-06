@@ -16,8 +16,8 @@ Gaps: retention is TBD, so C6 step 3 expects the 12-month list and will need upd
 | # | Title | Priority | Steps |
 |---|---|---|---|
 | C1 | [Merchant] Download a monthly statement | High | 4 |
-| C2 | [Merchant] Month with no payouts | Medium | 2 |
-| C3 | [Merchant] Another merchant's statement | Highest | 3 |
+| C2 | Month with no payouts | Medium | 2 |
+| C3 | [Payout statements] Security / Server-side checks | Highest | 3 |
 | C4 | [Support agent] View without downloading | High | 3 |
 | C5 | Large month performance | Medium | 3 |
 | C6 | [Payouts] Security / Server-side checks | Highest | 4 |
@@ -31,7 +31,7 @@ Gaps: retention is TBD, so C6 step 3 expects the 12-month list and will need upd
 | 3 | Open the file and count the rows | - | 12 rows; each has payout date; settlement period; gross; fees; net; the last four digits of the bank account |
 | 4 | Check the totals row against the rows | - | Gross; fees and net totals each equal the sum of the rows to the cent |
 
-**C3 — [Merchant] Another merchant's statement** (Preconditions: merchant A signed in; merchant B has payouts in March)
+**C3 — [Payout statements] Security / Server-side checks** (Preconditions: merchant A signed in; merchant B has payouts in March)
 
 | # | Step | Data | Expected result |
 |---|---|---|---|

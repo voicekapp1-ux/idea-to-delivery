@@ -24,7 +24,7 @@ Two routes, in order of preference:
 
 ## 4. Verify
 
-Read each Test issue back: steps saved in order, link to the story present, labels set. For a CSV import, ask the user to confirm the importer's result.
+The skill creates nothing in Xray, so there is nothing of its own to read back. Ask QA to confirm the importer's result: steps saved in order, link to the story present, labels set.
 
 ## 5. What this tool cannot do
 

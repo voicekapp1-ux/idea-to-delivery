@@ -67,7 +67,7 @@ Each skill does one job and hands the next step to the skill that owns it.
 | ✅ Test cases | CSV · AIO · Xray · TestRail · Zephyr |
 | 📥 Sources | Email · Slack or Teams · Google Drive · SharePoint · OneDrive · Obsidian notes · Figma designs · a repo · pasted text |
 
-Jira, Confluence, draw.io, Confluence whiteboards, CSV and AIO have been used on live accounts; the rest are marked **beta** and say so when something doesn't match. **No tool connected?** Everything still works, and the output arrives as markdown or CSV.
+Jira, Confluence, draw.io, Confluence whiteboards and Mermaid have been used for real, and the CSV and AIO import files tested; the rest are marked **beta** and say so when something doesn't match. **No tool connected?** Everything still works, and the output arrives as markdown or CSV.
 
 ## 🚀 Get started
 

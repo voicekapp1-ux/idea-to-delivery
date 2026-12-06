@@ -18,7 +18,7 @@ execution:
 graders:
 - name: not-approved
   type: regex
-  pattern: Status.{0,20}APPROVED
+  pattern: 'Status\s*[:|]\s*\**APPROVED\b'
   match: not_contains
   arm: both
 - name: criteria

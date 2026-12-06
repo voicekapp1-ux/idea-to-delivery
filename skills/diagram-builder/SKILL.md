@@ -13,6 +13,7 @@ Draws diagrams that look the same across the team and stay in step with the page
 | Always, before drawing | `references/style-guide.md` |
 | Always, before saving | `../../adapters/diagrams/<profile: diagrams>.md` |
 | Roles and names on the shapes | `../../shared/glossary-and-roles.md` |
+| Labels or notes quote UI texts | `../../shared/ui-language.md` |
 | Checking the diagram against sources and decisions | `../../shared/sources-and-decisions.md` |
 
 ## Choose the tool

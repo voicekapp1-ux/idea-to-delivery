@@ -1,6 +1,6 @@
 ---
 name: meeting-notes
-description: Turn a meeting transcript or rough notes into a short summary, decisions (who made them, with the source line), open questions by who must answer, actions with owners and dates only where said, requirement changes, story candidates, assumptions and parked topics, and hand each to the skill that owns it. Reads pasted text, a file, a docs or Obsidian note, or a meeting recorder's transcript. Use for "summarise this meeting", "meeting notes", "turn this transcript into actions", "what did we decide", "minutes from the refinement call", "action items from this call". Not for scheduling meetings or writing meeting agendas (the refinement agenda belongs to backlog-grooming, the retro agenda to sprint-reports).
+description: Turn a meeting transcript or rough notes into a short summary, decisions (who made them, with the source line), open questions by who must answer, actions with owners and dates only where said, requirement changes, story candidates, assumptions and parked topics, and hand each to the skill that owns it. Reads pasted text, a file, a docs or Obsidian note, or a meeting recorder's transcript. Use for "summarise this meeting", "meeting notes", "turn this transcript into actions", "what did we decide", "minutes from the refinement call", "action items from this call". Not for scheduling meetings or writing meeting agendas (the refinement agenda belongs to backlog-grooming, the retro agenda to sprint-reports), or for a retro's tracked action log (sprint-reports).
 ---
 
 # Meeting Notes
@@ -67,8 +67,8 @@ Actions
 ACT-01 | ... | <name, or "not named"> | <date, or "not said"> | <source>
 
 Requirement changes and story candidates
-| ID | Change or candidate | Affects (page, ticket, decision) | Source |
-SC-01 | As a <role>, <outcome> | ... | <source>
+| ID | As a… | Outcome | Depends on | Affects (page, ticket, decision) | Source |
+SC-01 | <role> | <outcome> | <dependency, or none> | ... | <source>
 
 Assumptions (voiced, not confirmed)
 | ID | Assumption | Said by | Source |
