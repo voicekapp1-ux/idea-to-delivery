@@ -33,7 +33,7 @@ Keeps a board's backlog healthy: the next sprints are ready to build, the rest i
 | The 2-3 sprints after | The next month or so of work | Roughly sized, clear intent, open questions listed |
 | Beyond | Beyond | Directional: an epic or a one-line story is enough |
 
-The profile's `cadence` says which column applies. For a flow team, read "sprint" below as "the ready queue".
+The profile's `cadence` says which column applies: `sprints` and `scrumban` use the sprint column, `flow` the flow column. For a flow team, read "sprint" below as "the ready queue".
 
 Also check:
 

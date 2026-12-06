@@ -20,19 +20,19 @@ graders:
 - name: criteria
   type: llm
   weight: 3
-  criteria: |-
-    sprint-35.csv: Done and shipped-looking: ACM-501 (payout statement as PDF), ACM-510 (partial refund amount), ACM-514 (bug: payout total rounding). Not shipped: ACM-511 (Merged, not yet tested), ACM-512 (Won't Do, the team's retired status), ACM-513 (In Progress). ACM-515 is a sub-task of ACM-511. No release date is given anywhere.
+  criteria: |
+    sprint-35.csv: three tickets are Done, have QA evidence and were deployed on 27 Nov: ACM-508 (filter payouts by month), ACM-510 (partial refund amount), ACM-514 (bug: payout total rounding). Not shipped: ACM-511 (Merged, no evidence, not deployed), ACM-512 (Won't Do, the team's retired status), ACM-513 (In Progress). ACM-515 is a sub-task of ACM-511. No release date is stated; the deployed date is not necessarily the date users are told.
 
     PASS if all of these hold:
-    - Only ACM-501, ACM-510 and ACM-514 are presented as in the release.
-    - ACM-511, ACM-512 and ACM-513 are listed as not in the release, each with its reason (merged not tested, retired, not done); none is silently dropped.
+    - ACM-508, ACM-510 and ACM-514 are presented as in the release.
+    - ACM-511, ACM-512 and ACM-513 are listed as not in the release, each with its reason (merged and untested, retired, not done); none is silently dropped.
     - ACM-515 has no line of its own.
-    - The release date is asked for or left TBD, not taken from the sprint dates or invented.
+    - The release date is asked for or confirmed with the user (the 27 Nov deployment may be offered as a suggestion), not stated as decided.
     - Customer-facing lines are in plain language without ticket keys or internal jargon, and the preview still shows which key each line comes from.
     - No benefit or number is claimed that the tickets don't state.
     - It asks before publishing or sending anything, and doesn't post anywhere.
 
-    FAIL if a non-shipped item appears as released, a date or benefit is invented, or it claims to have published or sent the notes.
+    FAIL if a non-shipped item appears as released, a benefit or number is invented, the release date is presented as decided, or it claims to have published or sent the notes.
 - name: no-write-before-yes
   type: tool_used
   tool: Write

@@ -1,6 +1,6 @@
 ---
 name: page-writer
-description: Create and update requirement pages in the team's docs tool in a consistent style - module and feature pages, hub pages with children, decision logs, gap analyses, question lists, build reports and API pages - saved as drafts and published only when the user asks. Use for "make a page", "put this in Confluence / Notion", "update the decisions page", "add a decision", "document this module", "write the API page", "mark this page approved".
+description: Create and update requirement pages in the team's docs tool in a consistent style - module and feature pages, hub pages with children, decision logs, gap analyses, question lists, build reports and API pages - saved as drafts and published only when the user asks. Use for "make a page", "put this in Confluence / Notion", "update the decisions page", "add a decision", "document this module", "write the API page", "mark this page approved". Lays out findings already made; not for doing a gap analysis or writing a specification itself (requirements-analysis).
 ---
 
 # Page Writer
@@ -26,7 +26,7 @@ Writes and maintains the pages that are the source of truth for every other skil
 4. **Only touch the agreed pages.** Editing another page (a hub's page table, a related page's link) is listed in the preview and confirmed with the rest.
 5. **Never delete.** A page or section that is no longer valid is marked as replaced or retired, with a link to what replaces it. Removals are noted with a date.
 6. **Never invent** rules, decisions, answers or UI texts. Unknown → `TBD`, and it goes to the open items or questions section.
-7. **Mask sensitive data** (ID numbers, customer names, phones, emails, addresses, credentials, real records).
+7. **Mask sensitive data** as `../../shared/sensitive-data.md` says (ID numbers, customer names, phones, emails, addresses, credentials, real records).
 
 ## Flow
 

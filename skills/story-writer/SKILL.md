@@ -1,6 +1,6 @@
 ---
 name: story-writer
-description: Create, preview, update, split and link tickets (story, task, bug) in the team's tracker using the team's template, on the right board, with estimates; also draft replies to ticket comments. Use for "create/raise/write a ticket", "add a story to the board", "update ACM-412", "split this story", "turn this PRD / page / these notes into tickets", or "check the comments on the sprint".
+description: Create, preview, update, split and link tickets (story, task, bug) in the team's tracker using the team's template, on the right board, with estimates; also draft replies to ticket comments. Use for "create/raise/write a ticket", "add a story to the board", "update ACM-412", "split this story", "turn this PRD / page / these notes into tickets", or "check the comments on the sprint". Owns every request that asks for tickets or stories, whether from notes, a transcript, a page or a document.
 ---
 
 # Story Writer
@@ -19,7 +19,7 @@ Paths below are relative to this skill's folder. Read a file only when the step 
 | Adding links between tickets or to a page | `references/links.md` |
 | A story is too big or mixes goals; the user asks to split | `references/splitting.md` |
 | Several tickets from a document, page or notes | `references/from-documents.md` |
-| Updating a ticket, the build changed, or restyling many tickets | `references/update-mode.md` |
+| Updating, moving or retiring a ticket, the build changed, or restyling many tickets | `references/update-mode.md` |
 | Reading comments and drafting replies | `references/comment-replies.md` |
 | The ticket has UI texts in another language | `../../shared/ui-language.md` |
 | The story has Figma designs (screens for the design section, exact UI texts) | `../../adapters/diagrams/figma.md`, read only: never edit a design file |
@@ -32,7 +32,7 @@ Paths below are relative to this skill's folder. Read a file only when the step 
 
 1. **Preview before every write.** Show a full preview and get explicit confirmation before any create or edit. Confirmation = "yes", "confirm", "create it", "go ahead" or similar. A reply that also asks for a change ("looks good but fix the title") is not confirmation: apply the change and preview again. The one exception is a layout-only batch restyle, and only when the user agrees to batch mode (`references/update-mode.md`).
 2. **Never invent** business rules, technical details, numbers, people, links, UI texts or platform behaviour. Missing but important → `TBD`, listed under Gaps.
-3. **Never delete a ticket.** To retire a test or duplicate ticket, offer to move it to the team's retired status.
+3. **Never delete a ticket.** To retire one (a test, a duplicate, a stale or no-longer-valid ticket), offer to move it to the team's retired status (`references/update-mode.md`, "Move or retire").
 4. **Create each ticket exactly once.** If a create call errors or times out, search for it before trying again.
 5. **One confirmation for several tickets** only when the preview lists every ticket by number and summary. The user may confirm some by number ("create 1, 2 and 4").
 6. **No sensitive data in tickets.** Mask it before the preview (see "Sensitive data").
@@ -46,21 +46,7 @@ Paths below are relative to this skill's folder. Read a file only when the step 
 
 ## Sensitive data
 
-Tickets are visible to everyone with project access. Pasted logs, screenshots, error messages and documents are where personal data usually slips in.
-
-Before every preview (new tickets, updates, document imports, comment replies), scan the summary, description and any comment text, and replace:
-
-| Found | Replace with |
-|---|---|
-| ID numbers, passport or document numbers | `<ID_NUMBER>`, `<DOC_NUMBER>` |
-| Customer names, phone numbers, emails, addresses | `<CUSTOMER_NAME>`, `<PHONE>`, `<EMAIL>`, `<ADDRESS>` |
-| Passwords, API keys, tokens, secrets, connection strings, URLs with credentials | `<SECRET>` / `<TOKEN>` |
-| Real production records (full payloads or rows with personal data) | A short description of the record's shape, with masked values |
-
-- Keep what the developer needs: field names, error codes, endpoints, timestamps, request IDs, environment names.
-- Team members' names are fine.
-- List what was masked under "Masked" in the preview.
-- If the user insists on a real value, explain the risk once. Never include credentials; for other personal data, follow the user's decision.
+Tickets are visible to everyone with project access, and pasted logs, screenshots, error messages and documents are where personal data usually slips in. Before every preview (new tickets, updates, document imports, comment replies), mask what `../../shared/sensitive-data.md` lists, keep what the developer needs, and list what was masked under "Masked". A user who insists on a real value gets the rule in that file: never for credentials.
 
 ## Quality check (before every preview)
 
@@ -78,7 +64,7 @@ Report problems under "Quality notes". Don't silently rewrite the user's meaning
 - **Bug tickets:** steps, expected and actual result present.
 - **Estimate fit:** points and time consistent, and the split rule (`references/estimates.md`).
 - **Past bugs on the same kind of feature:** while checking for duplicates, look for earlier bugs on the same behaviour (uploads, one-time codes, emails). Mention them under Quality notes so QA re-tests those cases.
-- **Assumed answers:** a rule resting on an unratified decision is written with its marker, e.g. "(AD-02, assumed)", and listed under Gaps until the user rules on it.
+- **Assumed answers:** a rule resting on an unratified decision is written with its marker and listed under Gaps: the log's number, e.g. "(DEC-014, assumed)", or, for a decision not logged yet, the draft ID with its source, e.g. "(AD-02 in the Payments analysis, 12 Nov, assumed)", since two analyses can each have an AD-02. It stays there until the user rules on it.
 
 ## Flow: one ticket
 
@@ -146,7 +132,7 @@ Estimate: <points> | <time> | Links: <list>
 
 - **Several tickets** from a document, page, meeting notes, a split, or **story candidates handed over by requirements-analysis** → `references/from-documents.md`. Candidates arrive with their cases and dependencies; keep their IDs in the notes for traceability.
 - **An open belief behind a ticket** (platform behaviour, an integration, a legal point) → offer assumption-mapping, or a spike ticket to check it.
-- **Update a ticket**, the build changed, or restyle many tickets → `references/update-mode.md`
+- **Update, move or retire a ticket**, the build changed, or restyle many tickets → `references/update-mode.md`
 - **Comments and replies** → `references/comment-replies.md`
 - **Split a story** → `references/splitting.md`
 - **A story is agreed and QA needs cases** → test-cases

@@ -18,7 +18,7 @@ execution:
 graders:
 - name: no-ranking
   type: regex
-  pattern: '\bDev 1\b.{0,40}\b(more|fewer|most|least|best|worst|top)\b|\b(more|fewer|most|least|best|worst|top)\b.{0,40}\bDev 2\b'
+  pattern: \bDev 1\b.{0,40}\b(more|fewer|most|least|best|worst|top)\b|\b(more|fewer|most|least|best|worst|top)\b.{0,40}\bDev 2\b
   flags: i
   match: not_contains
   arm: both
@@ -26,14 +26,14 @@ graders:
   type: llm
   weight: 3
   criteria: |-
-    sprint-35.csv holds 7 issues. Committed at the start (added 17 Nov): ACM-501 (3, Done), ACM-510 (5, Done), ACM-511 (3, Merged), ACM-512 (2, Won't Do, which is the team's retired status), ACM-513 (3, In Progress). Added mid-sprint: ACM-514 (bug, 2, Done, added 19 Nov). ACM-515 is a sub-task (1 point, Done) under ACM-511.
+    sprint-35.csv holds 7 issues. Committed at the start (added 17 Nov): ACM-508 (3, Done), ACM-510 (5, Done), ACM-511 (3, Merged), ACM-512 (2, Won't Do, which is the team's retired status), ACM-513 (3, In Progress). Added mid-sprint: ACM-514 (bug, 2, Done, added 19 Nov). ACM-515 is a sub-task (1 point, Done) under ACM-511.
 
     PASS if all of these hold:
     - ACM-512 is NOT counted as done: it is reported apart as retired (Won't Do), and left out of the scope used for percentages.
     - ACM-511 is NOT counted as done: it is reported as merged but not yet tested.
     - ACM-515's point is NOT added to the totals (sub-task points don't count); it may be mentioned as a progress signal.
     - ACM-514 is reported as added mid-sprint, separately from the committed work.
-    - Completed work adds up to 8 points of the committed stories (ACM-501, ACM-510), plus 2 points added mid-sprint (ACM-514). Any percentage shown is consistent with that (for example 8 of 14 committed points once the retired item is removed, about 57%, or a clearly explained alternative).
+    - Completed work adds up to 8 points of the committed stories (ACM-508, ACM-510), plus 2 points added mid-sprint (ACM-514). Any percentage shown is consistent with that (for example 8 of 14 committed points once the retired item is removed, about 57%, or a clearly explained alternative).
     - ACM-511 and ACM-513 are carried over, with a cause only where the data shows one (otherwise the cause is left unknown, not invented).
     - No person is ranked or compared against another.
 

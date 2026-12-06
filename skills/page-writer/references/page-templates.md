@@ -50,7 +50,7 @@ When the team's UI language differs from the spec language, a short summary in t
 
 ## Decision log
 
-1. Decided / Decisions needed: `# | Decision | Unblocks | Owner | Status`. Bold source lead-ins in the Decision cell. Status: ANSWERED · DECIDED · ASKED.
+1. Decided / Decisions needed: `# | Decision | Unblocks | Owner | Status`. Bold source lead-ins in the Decision cell. Status: ANSWERED · DECIDED · ASKED, the page's names for the shared decision statuses (`../../../shared/sources-and-decisions.md`): ASKED is Proposed; ANSWERED and DECIDED are Decided, by an authority or by the product owner.
 2. Open issues in a document or template: `# | Issue | Suggested resolution | Owner`, closed ones marked CLOSED.
 3. Conflicts between sources: `# | Topic | Source A | Source B | Position`.
 4. Unanswered questions, with the date asked.
@@ -59,7 +59,7 @@ When the team's UI language differs from the spec language, a short summary in t
 
 1. Method line (what was checked against what) and an "Updated <date>" note explaining the tags.
 2. Summary: `Area | Must | Should | Could | Total`, total row bold.
-3. One section per area: `# | Missing case | Gap in spec | Proposed handling | Priority`. Priority: MUST · SHOULD · COULD. Retired rows say RETIRED with the reason; out-of-scope rows say OUT OF SCOPE FOR NOW with the reason.
+3. One section per area, in requirements-analysis's case table (`../../requirements-analysis/references/analysis-formats.md`): `ID | Case | Status | Source / evidence | Next step`, with a `Priority` column added on the page (MUST · SHOULD · COULD). Retired rows say RETIRED with the reason; out-of-scope rows say OUT OF SCOPE FOR NOW with the reason.
 
 ## Questions for the lawyer or regulator
 

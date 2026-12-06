@@ -26,7 +26,7 @@ claude --plugin-dir /path/to/idea-to-delivery
 The flag takes a `.zip` as well, which Claude Code extracts for you:
 
 ```
-claude --plugin-dir /path/to/idea-to-delivery-0.3.0.zip
+claude --plugin-dir /path/to/idea-to-delivery-0.3.1.zip
 ```
 
 This zip holds a single `idea-to-delivery/` folder at its root, and I haven't tested whether the flag looks for the plugin manifest at the archive root or one level down. If it doesn't load, unzip it and point the flag at the folder instead — that route is the tested one.

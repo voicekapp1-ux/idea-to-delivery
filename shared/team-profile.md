@@ -15,6 +15,15 @@ None found → say so in one line and run the `team-profile-setup` skill. Never 
 
 A team with several products can keep one profile per product (`team-profile-<product>.md`) and say which one to use.
 
+## Your own adapters
+
+An adapter written for a tool this plugin doesn't cover (by setup, or by hand from `../adapters/_template.md`) is saved **outside the plugin**, like the profile, so an update can't wipe it:
+
+1. `./.idea-to-delivery/adapters/<job>/<tool>.md` in the folder you are working in (one product or repo)
+2. `~/.idea-to-delivery/adapters/<job>/<tool>.md` (follows you everywhere)
+
+`<job>` is `tickets`, `docs`, `diagrams` or `tests`. Skills look in those two places first, then in the plugin's own `adapters/`. A team's own copy of a supplied adapter (say, a changed `jira.md`) wins over the plugin's, so it survives updates too.
+
 ## Fields
 
 | Field | What it sets | Example |
@@ -27,6 +36,8 @@ A team with several products can keep one profile per product (`team-profile-<pr
 | `docs_space` | Space, database or folder for requirement pages | `PAY` |
 | `sources` | Where requirements reach the team from, and whether each is connected | Drive ✓, email ✓, Slack (not connected yet) |
 | `diagrams` | Diagram tool + adapter | `drawio` |
+| `diagrams_location` | Where saved diagrams go, for tools that keep them in one place (a Miro board, a FigJam file, a whiteboard's parent page) | `Payments flows` board |
+| `brand_colours` | The team's own diagram palette, when it differs from the built-in one; same meanings, different colours | built-in |
 | `tests` | Test-case tool + adapter | `csv` |
 | `tests_quoting` | `strict` (default) or `quoted`, once the team has tested their importer | `strict` |
 | `tests_folder` | Where cases are imported | `Payments->ACM-412` |
@@ -41,12 +52,12 @@ A team with several products can keep one profile per product (`team-profile-<pr
 | `ui_language` | Language of the product's UI texts, when it differs | Arabic (RTL) |
 | `glossary` | Terms with a fixed meaning, and terms not to confuse | Payout = transfer to the merchant's bank |
 | `platform` | A shared platform or core the product depends on, if any | Acme Core (sign-in, notifications) |
-| `escalate` | Who decides what, by topic | platform → Platform lead; legal → Legal team |
+| `escalate` | Who decides what, by topic: platform, legal, technical, business, and optionally security (the technical owner when not set) | platform → Platform lead; legal → Legal team; business → Product owner |
 | `decision_log` | Where decisions are recorded and how they are numbered | `DEC-001` on the Decisions page |
 | `source_tags` | The tags the team puts on rules to show where they came from | `[Contract]`, `[Legal]`, `[Docs]`, `[Decided n]` |
 | `page_style` | A house page style to keep instead of the built-in templates | built-in |
 | `owner` | How the user is credited as owner on pages and tickets | their name or handle |
-| `cadence` | `sprints` (Scrum, Scrumban) or `flow` (Kanban: work is pulled continuously) | `sprints` |
+| `cadence` | `sprints` (Scrum), `scrumban` (sprints with WIP limits) or `flow` (Kanban: work is pulled continuously). Wherever a skill says "sprint teams", `scrumban` counts as one | `sprints` |
 | `sprint_length` | How long a sprint runs (sprint teams) | 2 weeks |
 | `review_cadence` | How often a flow team reviews its numbers and refills the ready column | every 2 weeks |
 | `wip_limits` | Work-in-progress limit per column, and which column counts as started (Kanban and Scrumban teams) | In progress 4, Review 2; started = In progress |

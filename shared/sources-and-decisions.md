@@ -23,6 +23,17 @@ Show both sides of any conflict and ask; never pick one silently. Log conflicts 
 
 A log keeps its own style. Take the next number in the log the decision belongs to, in that log's format (`DEC-001`, a plain number, `D-01`). A later decision that changes an earlier one says so ("revises D-09"); the earlier one is never deleted.
 
+## Decision status (one list for every skill)
+
+| Status | Means | How it appears |
+|---|---|---|
+| Proposed | Said, suggested or assumed; the person who owns it hasn't confirmed | Meeting notes: Proposed. Decision log: ASKED, under "Decisions needed". In a ticket: "(…, assumed)" |
+| Decided | Confirmed by the person who owns it, in a meeting or in writing | Meeting notes: Decided. Decision log: DECIDED (the product owner) or ANSWERED (an authority such as legal or the platform team) |
+| Revised | Replaced by a later decision; keeps its number | "revised by D-12" beside it |
+| Retired | No longer applies | Struck through, with the reason |
+
+Requirements (`FR-`, `NFR-`) have their own statuses (Proposed, Agreed, Changed, Retired) in the requirements specification: a decision is a ruling, a requirement is what the system must do.
+
 ## Source tags on findings
 
 Mark where each rule comes from, with the tags the team uses, e.g. **[Contract]**, **[Legal]**, **[Docs]**, **[Decided n]**. A "proposed handling" with no tag is a proposal still to confirm.

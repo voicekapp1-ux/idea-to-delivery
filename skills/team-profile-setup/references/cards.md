@@ -10,7 +10,7 @@ Three short lines first: setup writes one file, the team profile, which every ot
 |---|---|---|
 | `Welcome` | Set up Idea to Delivery for your team now? | **Start setup (Recommended)**: about 5 minutes, nothing saved until you approve · **Try the samples first**: see it work on an invented team, with nothing connected · **Not now** |
 
-- **Try the samples first** → explain `../../../samples/README.md` in three lines (copy five files into an empty folder, paste a request), and offer setup again when they're done.
+- **Try the samples first** → explain `../../../samples/README.md` in three lines (copy six files into an empty folder, paste a request), and offer setup again when they're done.
 - **Not now** → say how to come back ("set up Idea to Delivery") and stop.
 
 **Welcome back** (a profile exists): show a five-line summary of it first (team, way of working, jobs, tools, where it's saved).
@@ -41,7 +41,7 @@ If the tracker is already connected and shows the way of working (a Jira board i
 
 | | Scrum | Kanban | Scrumban |
 |---|---|---|---|
-| Profile | `cadence: sprints` | `cadence: flow` | `cadence: sprints`, plus `wip_limits` |
+| Profile | `cadence: sprints` | `cadence: flow` | `cadence: scrumban`, plus `wip_limits` |
 | Asked later | Sprint length | WIP limits, the column that means started, how often they review and refill | Sprint length, WIP limits |
 | Never asked | WIP limits | Sprint length | — |
 | Estimates default | Points and time | None: items are right-sized instead | Points |
@@ -145,6 +145,8 @@ Most teams take the recommended settings. Offer that first, and list in one line
 | Decision log numbering | Pages | `DEC-001` · Plain numbers · Our own | `DEC-001` |
 | Source tags on rules | Pages | The defaults (`[Contract]`, `[Legal]`, `[Docs]`, `[Decided n]`) · Our own | Defaults |
 | Page style | Pages | Built-in templates · Our house style | Built-in |
+| Where diagrams are saved | Diagrams, in Miro, Figma or whiteboards | Text: the board, file or parent page | Ask |
+| Diagram colours | Diagrams | Built-in palette · Our brand colours | Built-in |
 | Importer reads quoted fields? | Test cases | Not tested: no commas in fields · Yes, tested | `strict` |
 | Where cases are imported | Test cases | Text: a path like `Payments->ACM-412` | Ask |
 | A ticket asking QA to write cases | Test cases | None · Yes, I'll name it | None |
@@ -161,7 +163,7 @@ Walk this table for the jobs the user picked. Anything still blank is asked now,
 | Analysis | `docs`, `glossary`, `platform`, `decision_log` |
 | Assumptions | `platform`, `escalate` |
 | Pages | `docs`, `docs_space`, `decision_log`, `source_tags`, `page_style` |
-| Diagrams | `diagrams`, `roles` |
+| Diagrams | `diagrams`, `roles`, `brand_colours`; `diagrams_location` for Miro, Figma and whiteboards |
 | Tickets | `tickets`, `tickets_project`, `tickets_boards`, `retired_status`, `template`, `estimates`, `estimate_bands` |
 | Test cases | `tests`, `tests_quoting`, `tests_folder`, `qa_ticket`, `roles` |
 | Grooming | `tickets`, `tickets_boards`, `retired_status`, `definition_of_ready`, `estimates`, `estimate_bands` |

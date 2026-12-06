@@ -41,7 +41,7 @@ If the user names a tool, use it.
 
 ## Rules
 
-- **Never delete a diagram.** A redraw is a new version; the old one is marked "Superseded by vX". Removing old versions is the user's decision.
+- **Never delete a diagram.** A redraw is a new version; the old one is marked "Superseded by vX". Old versions are kept, never removed: the label is how the history stays readable.
 - **Every step says who acts:** "Merchant: …", "Customer: …", "System: …", using the profile's roles.
 - **Every rule on the diagram has a source:** a note citing the decision, article or answer.
 - **UI texts** on a diagram are copied exactly; status names use the decided names.

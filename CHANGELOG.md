@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.3.1 — tidied and hardened
+
+A three-part review read every skill, shared rule, adapter, sample and eval against each other. No new features: the same plugin, saying the same thing everywhere.
+
+**Safety**
+- **Your own adapters are safe from updates.** An adapter setup writes for a new tool is saved in `.idea-to-delivery/adapters/` next to the profile (or under `~/.idea-to-delivery/`), never in the plugin folder an update replaces. Skills look there first.
+- **One masking rule, in `shared/sensitive-data.md`.** Every skill points to it. Credentials are always masked; other personal data is kept only when the user insists, after one warning, and the preview says so.
+- **No skill changes the profile silently.** A missing or wrong setting is offered with a before → after and a yes, like any other write. Skills now read the profile (team shape, sprint length, test quoting, estimate bands) instead of asking again.
+- **The batch-restyle exception is written into the shared rules,** and each batch lists its tickets first.
+- **Old diagram versions are kept,** never removed.
+- **Test cases are suggested for import, never imported,** in every test adapter.
+
+**One answer each**
+- **Which skill starts:** story-writer owns every request for tickets; meeting notes and requirements-analysis say they don't. Release notes owns "what shipped", sprint reports the numbers. Page-writer lays out findings already made.
+- **One gap-analysis table,** one list of decision statuses (Proposed, Decided, Revised, Retired) with how each skill shows them, and draft decision IDs that carry their source into tickets.
+- **"Done" in a sprint report and "shipped" in release notes** are different on purpose, and both skills now say so.
+- **Moving and retiring tickets** has its own previewed flow in story-writer, for any ticket, not just tests and duplicates.
+- **Scrumban is its own value,** `cadence: scrumban`.
+- **New profile settings:** `diagrams_location` and `brand_colours`; an optional `security` owner for security wording (the technical owner if not set); a `business` owner for scope decisions.
+- **Handoffs:** every handoff a skill offers is in the shared table, and every row in the table is offered by its skill.
+
+**Tools, samples and evals**
+- The CSV script accepts ClickUp, Trello, Asana, monday.com and GitHub ticket IDs. The crash sweep still raises nothing (663 runs), and the CSV output is unchanged.
+- draw.io and Confluence whiteboards fall back to Mermaid with no connector.
+- The samples no longer contradict each other: the finished sprint has QA evidence and deployment dates, and the backlog sits in later sprints. A new `samples/story-ACM-507.md` gives the test-case eval a story with no worked answer to copy.
+- **Fixed:** the requirements-spec eval could never pass (a regex in double quotes turned `\b` into a backspace). Two other eval patterns could match correct output; both are tighter. The setup evals share one tag.
+- The finished example story names who agreed its 10-second limit, and its test cases follow the current title rules.
+
 ## 0.3.0 — meeting notes, release notes, and a lighter setup
 
 - **New skill: meeting-notes.** Turns a transcript or rough notes into a short summary, decisions (who made them, the words said, the line they came from), open questions grouped by who must answer, actions with owners and dates only where they were said, requirement changes, assumptions and parked topics, then hands each to the skill that owns it. A decision counts as decided only when its owner made it in the meeting; otherwise it's proposed. Nothing is guessed: "owner: not named", "due: not said". Words that look misheard are flagged, never corrected.

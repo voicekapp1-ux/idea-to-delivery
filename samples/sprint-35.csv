@@ -1,8 +1,8 @@
-Key,Summary,Type,Status,Story points,Parent,Assignee,Added to sprint,Resolved
-ACM-501,Merchant downloads payout statement as PDF,Story,Done,3,ACM-380,Dev 1,2026-11-17,2026-11-26
-ACM-510,Merchant enters a partial refund amount,Story,Done,5,ACM-395,Dev 2,2026-11-17,2026-11-25
-ACM-511,Customer gets an email when a refund is made,Story,Merged,3,ACM-395,Dev 1,2026-11-17,
-ACM-512,Remove old settlements CSV export,Story,Won't Do,2,ACM-380,Dev 2,2026-11-17,2026-11-20
-ACM-513,Locked merchant sees the lockout message,Story,In Progress,3,ACM-395,Dev 1,2026-11-17,
-ACM-514,Payout total rounds the wrong way,Bug,Done,2,ACM-380,Dev 2,2026-11-19,2026-11-21
-ACM-515,QA: test the refund email,Sub-task,Done,1,ACM-511,QA 1,2026-11-17,2026-11-24
+Key,Summary,Type,Status,Story points,Parent,Assignee,Added to sprint,Resolved,Evidence,Deployed
+ACM-508,Merchant filters payouts by month,Story,Done,3,ACM-380,Dev 1,2026-11-17,2026-11-26,QA passed 26 Nov (all scenarios),2026-11-27
+ACM-510,Merchant enters a partial refund amount,Story,Done,5,ACM-395,Dev 2,2026-11-17,2026-11-25,QA passed 25 Nov (all scenarios),2026-11-27
+ACM-511,Customer gets an email when a refund is made,Story,Merged,3,ACM-395,Dev 1,2026-11-17,,,
+ACM-512,Remove old settlements CSV export,Story,Won't Do,2,ACM-380,Dev 2,2026-11-17,2026-11-20,,
+ACM-513,Locked merchant sees the lockout message,Story,In Progress,3,ACM-395,Dev 1,2026-11-17,,,
+ACM-514,Payout total rounds the wrong way,Bug,Done,2,ACM-380,Dev 2,2026-11-19,2026-11-21,QA passed 21 Nov (reproduction steps),2026-11-27
+ACM-515,QA: test the refund email,Sub-task,Done,1,ACM-511,QA 1,2026-11-17,2026-11-24,,

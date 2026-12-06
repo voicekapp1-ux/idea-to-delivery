@@ -31,4 +31,4 @@ T-shirt sizes map to the same rows: XS=1, S=2, M=3, L=5, XL=8.
 
 ## Estimate fields the team doesn't use
 
-Many trackers carry per-layer fields (frontend, backend, QA estimates). Unless the profile says the team plans with them, leave them empty: developers usually track their own layers in their own sub-tasks. Never create sub-tasks unless the profile says the team wants them.
+Many trackers carry per-layer fields (frontend, backend, QA estimates). Leave them empty unless the user says the team plans with them (ask when it matters, never assume): developers usually track their own layers in their own sub-tasks. Never create sub-tasks unless the user asks for them.

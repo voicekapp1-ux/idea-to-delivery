@@ -4,11 +4,11 @@ Shared by every skill in this plugin. Each skill adds its own detail; none may w
 
 ## Safety
 
-1. **Confirm before writing anywhere.** Show what will be created or changed (the ticket tool, the docs tool, a drive, chat, email) and wait for an explicit yes. A reply that also asks for a change is not a yes.
+1. **Confirm before writing anywhere.** Show what will be created or changed (the ticket tool, the docs tool, a drive, chat, email) and wait for an explicit yes. A reply that also asks for a change is not a yes. The one exception: a layout-only restyle of many tickets, once the user agrees to batch mode (story-writer's `update-mode.md`), where each batch lists its tickets before it is applied and is checked after.
 2. **Never invent** rules, numbers, people, links, UI texts, legal positions or platform behaviour. Unknown → `TBD`, listed as a gap or open question.
 3. **Only touch what was asked.** Anything else that would change (another ticket, another page) is listed and confirmed with the rest. Suggestions about other items come after the main work, never as side effects.
 4. **Never delete.** Retire instead: a ticket moves to the team's retired status, a page is marked as replaced and links to what replaces it.
-5. **Mask sensitive data** before showing or writing anything: ID and document numbers, customer names, phones, emails, addresses, credentials, real production records.
+5. **Mask sensitive data** before showing or writing anything: ID and document numbers, customer names, phones, emails, addresses, credentials, real production records. The table, and the one exception (a user who insists on a real value that isn't a credential), are in `sensitive-data.md`.
 6. **Decisions above your level** (technical direction, platform behaviour, legal positions) go to the right person. Name who, and offer to draft the question; never answer for them.
 
 ## Reading sources
@@ -20,6 +20,8 @@ Shared by every skill in this plugin. Each skill adds its own detail; none may w
 ## The team profile
 
 Every skill reads the team's settings before it starts: which tools, which template, which roles, which estimates. See `team-profile.md`. No profile yet → run the `team-profile-setup` skill first.
+
+**Adapters:** a team's own adapter, for a tool this plugin doesn't cover, lives outside the plugin, where an update can't wipe it (`team-profile.md`, "Your own adapters"). Wherever a skill reads `adapters/<job>/<tool>.md`, look for the team's own copy first.
 
 **No skill changes the profile silently.** A setting that is missing or turns out wrong is offered to the profile with a before → after and the user's yes, like any other write.
 

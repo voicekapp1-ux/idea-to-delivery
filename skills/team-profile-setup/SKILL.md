@@ -83,7 +83,7 @@ Each step's exact card is in `references/cards.md`, under the same heading. Read
 
 1. Check whether a connector for it exists; if not, say so and offer `export`.
 2. Look at what the connector actually offers, and map its actions to the jobs: create an item, update it, link items, comment, list sprints or iterations, change status.
-3. Write the adapter from `../../adapters/_template.md`, including the "what this tool cannot do" section, which is the part that matters.
+3. Write the adapter from `../../adapters/_template.md`, including the "what this tool cannot do" section, which is the part that matters. Save it next to the profile, as `.idea-to-delivery/adapters/<job>/<tool>.md` (or under `~/.idea-to-delivery/` for a profile saved there), never inside the plugin's folder (`../../shared/team-profile.md`, "Your own adapters").
 4. Show it to the user before saving, and mark it beta until they have used it once.
 
 ## Rules

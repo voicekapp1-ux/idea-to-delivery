@@ -12,7 +12,7 @@ Needs Miro's own MCP server (`https://mcp.miro.com`, OAuth; on Enterprise plans 
 
 | Needed | How |
 |---|---|
-| Board | The profile names it; otherwise `content_search` by title, ask if unclear |
+| Board | The profile's `diagrams_location`; otherwise `content_search` by title, ask if unclear |
 | Where to draw | A frame per diagram; read only that frame (`canvas_read_as_svg`), not the whole board |
 | A diagram to copy the pattern from | `canvas_read_as_svg` on its frame |
 

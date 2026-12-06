@@ -13,7 +13,7 @@ Needs Figma's official MCP server, remote (`https://mcp.figma.com/mcp`, Figma si
 | Needed | How |
 |---|---|
 | Design file and frames | The story's design link. The remote server needs a link to the layer, not "my selection" |
-| A FigJam board | The profile names it, or a new file from `create_new_file` (it lands in the user's drafts) |
+| A FigJam board | The profile's `diagrams_location`, or a new file from `create_new_file` (it lands in the user's drafts) |
 | An existing diagram | `get_figjam` (XML outline plus screenshots) |
 
 ## 3. Do the job

@@ -31,7 +31,7 @@ The default pass mark is 1.0: one failed check in one run fails the case. Gradin
 | `story-from-notes` | story-writer | Full preview and a question before creating; attempt limit left TBD; "quickly" flagged; customer data masked |
 | `gap-analysis` | requirements-analysis | Says what was read, cites sections, finds real gaps, answers none of them itself |
 | `assumptions` | assumption-mapping | Testable assumptions, rated and ranked, cheapest check for the top few, legal points not answered |
-| `test-cases-preview` | test-cases | Cases previewed in chat before any CSV; `[Role]` titles; every step has an expected result |
+| `test-cases-preview` | test-cases | Cases for a story it has no worked answer for (ACM-507): previewed before any CSV, `[Role]` titles, every step with an expected result, the attempt limit left TBD, T1 quoted exactly |
 | `grooming` | backlog-grooming | Finds the planted problems (oversized, duplicate, stale, vague); proposes, never deletes |
 | `requirements-spec` | requirements-analysis | Numbered, sourced requirements from the spec only; open points kept open; no invented NFR numbers or ticket keys |
 | `sprint-report` | sprint-reports | Retired, merged-but-untested and sub-task points not counted as done; mid-sprint additions shown apart; no one ranked |

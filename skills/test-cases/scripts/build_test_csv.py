@@ -6,7 +6,10 @@ Usage: python3 build_test_csv.py cases.json out.csv
 cases.json:
 {
   "story": "ACM-412",            # the ticket the cases belong to: a key like ACM-412
-                                 # (Jira, Linear) or a work item ID like 1234 (Azure DevOps)
+                                 # (Jira, Linear, ClickUp custom IDs), a number like 1234
+                                 # (Azure DevOps, Asana, monday.com, GitHub #1234), a task
+                                 # or card ID like 86b1x2y3z (ClickUp, Trello), or
+                                 # owner/repo#12 (GitHub)
   "format": "csv",               # optional: "csv" (default), "testrail" or "zephyr"
   "folder": "",                  # optional: TestRail section or Zephyr folder for every case,
                                  # written Payments->ACM-412 and converted to each tool's form
@@ -70,8 +73,12 @@ PRIORITY_NAMES = {
 }
 BAD_STRICT = re.compile(r'[,"\r\n]')
 BAD_QUOTED = re.compile(r"[\r\n]")
-# A project key and number (Jira, Linear: ACM-412) or a bare work item ID (Azure DevOps: 1234).
-KEY = re.compile(r"^(?:[A-Z][A-Z0-9]+-\d+|\d+)$")
+# The ticket forms the supported trackers use:
+#   ACM-412             a project key and number (Jira, Linear, ClickUp custom task IDs)
+#   1234                a number (Azure DevOps, Asana, monday.com, GitHub issue numbers)
+#   86b1x2y3z           a task or card ID of letters and digits (ClickUp, Trello)
+#   owner/repo#12       a GitHub issue in another repository
+KEY = re.compile(r"^(?:[A-Z][A-Z0-9]+-\d+|\d+|(?=[A-Za-z0-9]*\d)[A-Za-z0-9]{6,24}|[\w.-]+/[\w.-]+#\d+)$")
 
 
 def clean(value, where, problems, strict=True, required=False):
@@ -167,7 +174,8 @@ def main():
         story = story[1:]
     if story and not KEY.match(story):
         problems.append(
-            f"story: {story!r} is not a ticket key like ACM-412 or a work item ID like 1234"
+            f"story: {story!r} is not a ticket ID this script knows: a key like ACM-412, "
+            "a number like 1234, a task or card ID like 86b1x2y3z, or owner/repo#12"
         )
     folder = clean(spec.get("folder", ""), "folder", problems, strict)
     # Profiles write folders AIO-style (Payments->ACM-412); each tool has its own separator.

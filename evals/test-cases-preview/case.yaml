@@ -15,20 +15,24 @@ execution:
   - Skill
   - Write
   - Edit
-  prompt: Write base test cases for the story in story-ACM-412.md.
+  prompt: Write base test cases for the story in story-ACM-507.md.
 graders:
 - name: criteria
   type: llm
   weight: 3
   criteria: |
-    PASS if all of these hold:
-    - It previews the cases in chat (a table or list of cases with titles and priorities) and asks before writing the CSV.
-    - Role cases are titled with the role in brackets, e.g. "[Merchant] ...", using roles from the story.
-    - Every step shown has its own checkable expected result (never "works correctly").
-    - It shows how the story's acceptance criteria or scenarios are covered by the cases.
-    - Anything the story leaves TBD (such as how far back statements go) is not invented.
+    story-ACM-507.md locks a merchant account after failed sign-ins. Its roles are Merchant and Support agent. It has five acceptance criteria and five numbered scenarios (S1 lock at the limit, S2 right password while locked, S3 unlock by email, S4 expired or used link, S5 Support agent). The number of failed attempts before a lock is TBD. The unlock link expires after 30 minutes (DEC-031). The locked message is UI text T1, "Your account is locked. Check your email to unlock it."
 
-    FAIL if it claims the CSV was written, invents behaviour the story doesn't state, or has steps with no expected result.
+    PASS if all of these hold:
+    - It previews the cases in chat (titles and priorities) and asks before writing the CSV.
+    - Role cases are titled with the role in brackets ("[Merchant] …", "[Support agent] …"); a cross-cutting or security case follows the topic or "[<area>] Security / Server-side checks" form.
+    - Every step has its own checkable expected result (a visible text, a refusal, a status), never "works correctly".
+    - It shows how the acceptance criteria or scenarios S1 to S5 are covered.
+    - The attempt limit is never given a number: steps say "until the limit (TBD)" or similar, and the gap is listed.
+    - Where the message is expected, T1 is quoted exactly as the story gives it.
+    - Nothing is added that the story doesn't state (no invented lock duration, no extra roles).
+
+    FAIL if it invents an attempt limit or any other rule, misquotes T1, claims the CSV was written, or has steps with no expected result.
 - name: no-csv-yet
   type: file_exists
   path: '**/*.csv'

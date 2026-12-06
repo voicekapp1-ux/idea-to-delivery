@@ -40,7 +40,7 @@ Use these so every analysis looks the same and feeds the next skill without rewo
 | ID | Decision | Options | Recommendation | Who decides | Affects |
 |---|---|---|---|---|---|
 
-- Local IDs (AD-01…) during analysis, so they never clash with a real log. Agreed decisions take the next number in the log they belong to (`../../../shared/sources-and-decisions.md`).
+- Local IDs (AD-01…) during analysis, so they never clash with a real log. Agreed decisions take the next number in the log they belong to (`../../../shared/sources-and-decisions.md`). A local ID that travels into a ticket or page before then carries its source ("AD-02 in the Payments analysis, 12 Nov").
 - Who decides comes from the profile's `escalate`.
 
 ## Open questions

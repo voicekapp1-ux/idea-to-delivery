@@ -8,7 +8,7 @@ The default. A CSV most test tools import, and a spreadsheet opens.
 
 Nothing to connect. Build the file with `../../skills/test-cases/scripts/build_test_csv.py`. It needs Python 3; where there is none, the test-cases skill (step 5) says how to build and check the file by hand.
 
-`Story ID` takes the ticket the cases belong to: a key like `ACM-412` (Jira, Linear) or a work item ID like `1234` (Azure DevOps; a leading `#` is dropped).
+`Story ID` takes the ticket the cases belong to, in the form its tracker uses: a key like `ACM-412` (Jira, Linear, ClickUp custom IDs), a number like `1234` (Azure DevOps, Asana, monday.com, GitHub; a leading `#` is dropped), a task or card ID like `86b1x2y3z` (ClickUp, Trello), or `owner/repo#12` (a GitHub issue in another repository).
 
 ## 2. Resolve live
 

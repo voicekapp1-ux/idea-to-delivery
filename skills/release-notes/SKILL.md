@@ -1,6 +1,6 @@
 ---
 name: release-notes
-description: Turn the tickets that actually shipped into release notes and a stakeholder update, from real tracker data - customer-facing notes in plain language (New, Improved, Fixed) and an internal update on what shipped against the goal, what slipped and why, risks and known issues. Works from a sprint, a release or fix version, a date range, an epic or a list of keys. Use for "release notes", "what's new", "changelog for customers", "what shipped this sprint", "stakeholder update", "write the release announcement". Not for software changelogs generated from git commits or pull requests, or for app store listings.
+description: Turn the tickets that actually shipped into release notes and a stakeholder update, from real tracker data - customer-facing notes in plain language (New, Improved, Fixed) and an internal update on what shipped against the goal, what slipped and why, risks and known issues. Works from a sprint, a release or fix version, a date range, an epic or a list of keys. Use for "release notes", "what's new", "changelog for customers", "what shipped this sprint", "stakeholder update", "write the release announcement". Not for software changelogs generated from git commits or pull requests, app store listings, or say / do, velocity, capacity or flow metrics (sprint-reports).
 ---
 
 # Release Notes
@@ -14,7 +14,7 @@ Turns finished tickets into two separate texts: notes for customers and users, i
 | No ticket connector, or a pasted list or export | `../../adapters/tickets/export.md` |
 | Writing the two texts | `references/formats.md` |
 | Counting rules (retired, merged, done but unproven) | `../sprint-reports/SKILL.md`, `../sprint-reports/references/sprint-report.md` |
-| Masking personal data | `../story-writer/SKILL.md` ("Sensitive data") |
+| Masking personal data | `../../shared/sensitive-data.md` |
 | The notes quote UI texts | `../../shared/ui-language.md` |
 | Role names, product terms, internal names | `../../shared/glossary-and-roles.md` |
 | Citing pages and decisions | `../../shared/sources-and-decisions.md` |
@@ -23,12 +23,12 @@ Turns finished tickets into two separate texts: notes for customers and users, i
 ## Hard rules
 
 1. **Read only.** Never change a ticket (status, fix version, label, comment). A ticket that needs fixing goes to story-writer.
-2. **Only what shipped goes in.** Shipped = in a done status, tested, with evidence, and released to users. These are not shipped: the profile's `retired_status`, cancelled or won't-do, "merged, not yet tested", done with no evidence (no "Tested in" key, no scenario evidence), and anything not done. Each goes under "Not in this release" with its reason. Nothing is dropped silently.
+2. **Only what shipped goes in.** Shipped = in a done status, tested, with evidence, and released to users. These are not shipped: the profile's `retired_status`, cancelled or won't-do, "merged, not yet tested", done with no evidence (no "Tested in" key, no scenario evidence), and anything not done. Each goes under "Not in this release" with its reason. Nothing is dropped silently. This is stricter than a sprint report's Completed on purpose: a sprint report measures work finished; release notes promise what users have.
 3. **Ask, never assume,** whether an item behind a feature flag is switched on, and whether an item was deployed when the ticket doesn't show it. Until the user answers, the item sits under "Waiting on you", not in the notes.
 4. **Never invent** a benefit, number, date, customer impact or release date. Only what the tickets say or the user says. Unknown → `TBD`, listed under Gaps.
 5. **Every line traces to its ticket key.** The internal update keeps the keys; the customer notes may drop them, but the preview always shows the mapping.
-6. **Mask personal data** with story-writer's table before the preview. A bug "fixed for <CUSTOMER_NAME>" becomes the fix, never the customer.
-7. **Security fixes** are described by outcome only: no exploit detail, endpoint or steps to reproduce. Flag each for the owner in `escalate`; the customer notes stay marked `HOLD: security wording` until the user confirms that owner agreed the line.
+6. **Mask personal data** (`../../shared/sensitive-data.md`) before the preview. A bug "fixed for <CUSTOMER_NAME>" becomes the fix, never the customer.
+7. **Security fixes** are described by outcome only: no exploit detail, endpoint or steps to reproduce. Flag each for `escalate`'s security owner (the technical owner if none is set); the customer notes stay marked `HOLD: security wording` until the user confirms that owner agreed the line.
 8. **Nothing is sent.** Delivery is in the reply, as a draft page (page-writer's rules), or as a file to paste. Never post to Slack, Teams, email, a channel or a status page, unless the user explicitly asks and confirms the exact text and the destination.
 
 ## Flow

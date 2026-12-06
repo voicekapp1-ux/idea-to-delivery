@@ -1,6 +1,6 @@
 # Diagram style guide
 
-One palette for every diagram, whatever the tool. A team with its own brand colours records them in the profile and those win; keep the same meanings.
+One palette for every diagram, whatever the tool. A team with its own brand colours keeps them in the profile's `brand_colours`, and those win; keep the same meanings. New colours are offered to the profile with the user's yes.
 
 ## Colours (fill / stroke)
 

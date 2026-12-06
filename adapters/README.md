@@ -31,4 +31,4 @@ With no connector, every skill still works: `tickets/export.md` and `docs/export
 
 ## Adding your own tool
 
-Copy `_template.md`, fill in the five sections, and set the profile to its name. The `team-profile-setup` skill can do this with you: it looks at what the connector offers, maps it to the jobs, and shows you the adapter before saving it.
+Copy `_template.md`, fill in the five sections, save it as `.idea-to-delivery/adapters/<job>/<tool>.md` in your project or `~/.idea-to-delivery/adapters/<job>/<tool>.md` (never inside this plugin's folder: an update replaces it), and set the profile to its name. Skills look there before they look here. The `team-profile-setup` skill can do this with you: it looks at what the connector offers, maps it to the jobs, and shows you the adapter before saving it.

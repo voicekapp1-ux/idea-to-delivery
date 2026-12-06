@@ -1,6 +1,6 @@
 ---
 name: meeting-notes
-description: Turn a meeting transcript or rough notes into a short summary, decisions (who made them, with the source line), open questions by who must answer, actions with owners and dates only where said, requirement changes, story candidates, assumptions and parked topics, and hand each to the skill that owns it. Reads pasted text, a file, a docs or Obsidian note, or a meeting recorder's transcript. Use for "summarise this meeting", "meeting notes", "turn this transcript into actions", "what did we decide", "minutes from the refinement call", "action items from this call". Not for scheduling meetings or writing meeting agendas (the refinement agenda belongs to backlog-grooming, the retro agenda to sprint-reports), or for a retro's tracked action log (sprint-reports).
+description: Turn a meeting transcript or rough notes into a short summary, decisions (who made them, with the source line), open questions by who must answer, actions with owners and dates only where said, requirement changes, story candidates, assumptions and parked topics, and hand each to the skill that owns it. Reads pasted text, a file, a docs or Obsidian note, or a meeting recorder's transcript. Use for "summarise this meeting", "meeting notes", "turn this transcript into actions", "what did we decide", "minutes from the refinement call", "action items from this call". Not for scheduling meetings or writing meeting agendas (the refinement agenda belongs to backlog-grooming, the retro agenda to sprint-reports), or for a retro's tracked action log (sprint-reports), or for drafting tickets straight from notes (story-writer).
 ---
 
 # Meeting Notes
@@ -17,7 +17,7 @@ Paths are relative to this skill's folder. Read a file when its step comes up.
 | Roles, product terms | `../../shared/glossary-and-roles.md` |
 | Something said about the platform or another team's service | `../../shared/dependencies.md` |
 | UI texts quoted in the meeting | `../../shared/ui-language.md` |
-| Masking personal data | `../story-writer/SKILL.md` ("Sensitive data") |
+| Masking personal data | `../../shared/sensitive-data.md` |
 | The notes live in, or go to, the docs tool or a file | `../../adapters/docs/<profile: docs>.md`, `../page-writer/SKILL.md` |
 
 ## Hard rules
@@ -26,7 +26,7 @@ Paths are relative to this skill's folder. Read a file when its step comes up.
 2. **A decision is what was decided, not what was hoped.** "We'll probably…", "I think…", "let's see" are open questions or assumptions, never decisions.
 3. **Proposed until the owner confirms.** A decision is Decided only when the person who owns it (by topic, from the profile's `escalate`; business and scope calls to the product owner) made it in the meeting. Otherwise it is Proposed, with that owner named.
 4. **Conflicts are shown, never settled.** What was said versus an existing page or decision: show both and ask (`../../shared/sources-and-decisions.md`).
-5. **Mask customers and outside parties** with story-writer's table. Team members' names stay. Drop small talk and anything personal about attendees.
+5. **Mask customers and outside parties** (`../../shared/sensitive-data.md`). Team members' names stay. Drop small talk and anything personal about attendees.
 6. **Preview before any write, and wait for a yes.** Never send the notes, message attendees, create calendar items or tickets, or change a recording.
 
 ## Flow

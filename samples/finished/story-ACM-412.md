@@ -16,7 +16,7 @@ Priority: Medium | Assignee: unassigned | Parent: ACM-380 (Payout visibility)
 Links: blocks ACM-418 · relates to ACM-399 | Web link: Payments · Payout statements
 Other tickets affected: ACM-418 (gains a Blocks link from this ticket)
 Gaps / drafts: retention period TBD (how far back statements go); Scenario 5 drafted
-Quality notes: "quickly" in the original note replaced with a measurable criterion (10 s)
+Quality notes: "quickly" in the original note replaced with a measurable criterion: 10 s for up to 500 payouts, agreed by A. Rivera (product owner) in refinement on 4 Nov
 Masked: one merchant name and bank account in the pasted support ticket
 ```
 

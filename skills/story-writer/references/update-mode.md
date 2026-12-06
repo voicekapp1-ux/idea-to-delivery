@@ -8,6 +8,15 @@
 4. Apply. Labels usually replace the whole list: send the full combined list.
 5. Status changes only when asked, and never as part of an update.
 
+## Move or retire
+
+Use for "move ACM-412 to the next sprint", "retire the stale ones", and the moves and retirements that backlog-grooming and sprint-reports hand over once the user has confirmed them.
+
+1. **Read each ticket's current place:** sprint, column or status, and its links.
+2. **Preview** `Ticket | Now | After | Why` for every ticket, plus `Other tickets affected` (a link that changes, a parent epic's progress). Wait for a yes; the user may confirm some by number.
+3. **Retire** means moving to the profile's `retired_status`, with a comment saying why and linking what replaces it, if anything. Never delete, and never close a retired ticket as done.
+4. **Apply, read each ticket back,** and report anything that didn't save.
+
 ## When the agreed behaviour changed
 
 Use when comments, QA or a decision show that the story must now describe something different ("update ACM-412 to match what the platform does").
@@ -29,6 +38,6 @@ Use when the user asks to restyle many existing tickets and the meaning stays ex
 
 1. **Pilot:** the first ticket gets a full before → after preview. Once approved, it is the model for the rest.
 2. **Ask for batch mode:** say how many tickets, the batch size (default 5), and what will and won't change. Wait for a yes.
-3. **Each batch:** apply the edits, read each ticket back to check it saved, then report `Ticket | What changed | Check OK`.
+3. **Each batch:** list the batch's tickets first, apply the edits, read each ticket back to check it saved, then report `Ticket | What changed | Check OK`.
 4. **Stop on content:** a ticket needing a real content change (unclear rule, wrong scenario, missing text) is left out, listed under "Needs your review", and handled later with a full preview.
 5. **Never in batch mode:** new tickets, status changes, links, estimates, or anything outside the agreed list.

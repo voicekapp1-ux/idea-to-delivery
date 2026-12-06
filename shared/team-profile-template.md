@@ -15,6 +15,8 @@ docs_space: <space, database or folder>
 sources:                          # where requirements reach you from
   - <email | slack | drive | sharepoint | onedrive | obsidian | figma | repo | attachments>: connected | not connected yet
 diagrams: drawio | confluence-whiteboard | miro | figma | mermaid
+diagrams_location: <Miro board, FigJam file or whiteboard parent page; leave out for draw.io and Mermaid>
+brand_colours: built-in | <your palette: fill and stroke per meaning>
 tests: csv | aio | xray | testrail | zephyr
 tests_quoting: strict | quoted   # quoted only after testing your importer
 tests_folder: <where cases are imported, e.g. Payments->ACM-412>
@@ -44,9 +46,10 @@ escalate:
   legal: <role or name>
   business: <who decides business and scope questions, e.g. the product owner>
   technical: <role or name>
+  security: <optional; who agrees security wording; the technical owner if left out>
 decision_log: <where decisions live, and how they are numbered>
 owner: <how you are credited on pages and tickets>
-cadence: sprints | flow        # sprints = Scrum or Scrumban; flow = Kanban, work pulled continuously
+cadence: sprints | scrumban | flow   # sprints = Scrum; scrumban = sprints with WIP limits; flow = Kanban, work pulled continuously
 sprint_length: 2 weeks          # sprint teams
 review_cadence: <flow teams: how often you review and refill, e.g. every 2 weeks>
 wip_limits: <Kanban and Scrumban: limit per column, and which column means started>
