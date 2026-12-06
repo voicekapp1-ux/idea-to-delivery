@@ -7,8 +7,10 @@
 - **Built for the card limits:** at most four questions a card and four choices a question. The eight jobs split into "Plan & write" and "Deliver"; long tool lists show what's connected and the most common, and name the rest under Other. Anything only you can type (roles, terms, names) comes as one short message with an example, not a card.
 - **Review before saving:** a scannable summary, then "Save in this project", "Save for all my projects" or "Change something", with the full file attached where the card can show it.
 - **Welcome back:** running setup again opens with your current profile and "Change something", and goes straight to the change when you've already said what it is.
+- **A cheat sheet when you're done:** right after saving, a table of what you set up (your real tools, board and way of working) and what you can now say ("Draft a ticket from these notes", "What's sprint-ready?"), with a line for anything not connected yet. Say **"show my setup"** any time to see it again.
+- **An optional quick-start guide file,** `idea-to-delivery-guide.md`, saved next to the profile (never on the Desktop) if you say yes on the review card. It's built from the profile and refreshed whenever the profile changes, so it never goes stale; a file of that name that setup didn't write is never touched.
 - **No card support** (a plain terminal): the same steps as numbered text questions.
-- The `setup-fresh` and `setup-existing` evals check the welcome and the straight-to-the-change update.
+- The `setup-fresh` and `setup-existing` evals check the welcome and the straight-to-the-change update; a new `show-my-setup` eval checks the cheat sheet comes from the saved profile and changes nothing.
 
 ## 0.2.2 — one folder, one README
 

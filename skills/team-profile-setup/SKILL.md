@@ -1,16 +1,17 @@
 ---
 name: team-profile-setup
-description: Set up the Idea to Delivery toolkit - create or update the team profile its other skills read, through a short card-by-card onboarding. Finds which tools are already connected, asks how the team works (Scrum, Kanban, Scrumban), which jobs it does and which tools it uses, captures the template, estimates, roles, glossary and the conventions each job needs. Also writes an Idea to Delivery adapter for a ticket, docs, diagram or test tool that has none. Use for "set up Idea to Delivery", "set up my team profile", "update my team profile", "change the team profile settings", "add an adapter for my tool", or when another Idea to Delivery skill finds no team profile. Not for setting up Claude itself, other plugins, or a CRM or sales tool.
+description: Set up the Idea to Delivery toolkit - create or update the team profile its other skills read, through a short card-by-card onboarding. Finds which tools are already connected, asks how the team works (Scrum, Kanban, Scrumban), which jobs it does and which tools it uses, captures the template, estimates, roles, glossary and the conventions each job needs. Also writes an Idea to Delivery adapter for a ticket, docs, diagram or test tool that has none. Use for "set up Idea to Delivery", "set up my team profile", "update my team profile", "change the team profile settings", "add an adapter for my tool", "show my setup", or when another Idea to Delivery skill finds no team profile. Not for setting up Claude itself, other plugins, or a CRM or sales tool.
 ---
 
 # Team profile setup
 
-Writes the team profile every other skill reads, through a short onboarding: a welcome, six numbered steps, a review, and a first win. Done properly, nothing else should have to stop and ask the user a settings question later.
+Writes the team profile every other skill reads, through a short onboarding: a welcome, six numbered steps, a review, a cheat sheet of what the user can now ask for, and a first win. Done properly, nothing else should have to stop and ask the user a settings question later.
 
 | When | Read |
 |---|---|
 | Always | `../../shared/team-profile.md` (where the profile lives, every field) |
 | The user wants to try the samples first | `../../samples/README.md` |
+| Showing the cheat sheet, or writing the guide file | `references/quick-start.md` |
 | Adding a tool with no adapter | `../../adapters/README.md`, `../../adapters/_template.md` |
 
 ## When to run
@@ -42,7 +43,8 @@ The onboarding is a run of **cards**: one multiple-choice call each (in Claude C
 | 3 · Sources and connections | Where requirements arrive; connect what's missing; confirm what the tracker shows | — |
 | 4 · Your team | Roles and terms (text), languages, decision owners | — |
 | 5 · The details | Recommended settings, or choose each | Nothing left to decide |
-| 6 · Review | Save here, save for all projects, or change something | — |
+| 6 · Review | Save here, save for all projects, or change something; and whether to keep a guide file | — |
+| ✅ Cheat sheet | What they set up, and what they can now say, on screen | — |
 | 🚀 First win | Draft a ticket, analyse a document, try the samples, or done | — |
 
 **Ask only what the team's jobs and way of working need.** A Kanban team is never asked about sprint length, and a team that doesn't write test cases never sees the importer question.
@@ -79,9 +81,11 @@ Three short lines first: setup writes one file, the team profile, which every ot
 
 | Header | Question | Options |
 |---|---|---|
-| `Welcome back` | Your profile for <team> is set up. What would you like to do? | **Change something (Recommended)** · **Fill in what's still open** (only when fields are `ask when needed`) · **Add a tool** · **Just show it** |
+| `Welcome back` | Your profile for <team> is set up. What would you like to do? | **Change something (Recommended)** · **Fill in what's still open** (only when fields are `ask when needed`) · **Add a tool** · **Show my setup** |
 
 Then only the cards that cover the change, with the progress counting those cards only (`Step 1 of 2`).
+
+**Show my setup**, or the user asking for it directly ("show my setup", "what did I set up?"): show the cheat sheet (`references/quick-start.md`) and stop. No card, no questions, nothing written.
 
 **If the user's message already says what changed** ("we've moved to 3-week sprints"), skip the Welcome back card: show the summary, then go straight to the before → after for that change.
 
@@ -243,16 +247,21 @@ Show the profile as a short summary table first (`Area | Setting`: way of workin
 | Header | Question | Options |
 |---|---|---|
 | `Review` | Save this profile? | **Save in this project (Recommended)**: `./team-profile.md`, settings for this product · **Save for all my projects**: `~/.idea-to-delivery/team-profile.md` · **Change something** |
+| `Guide` | Also keep a one-page quick-start guide next to it? | **Yes (Recommended)**: `idea-to-delivery-guide.md`, beside the profile, refreshed whenever the profile changes · **No, the summary on screen is enough** |
 
-Where the card can show a preview, attach the full profile file to each save option. Never save inside the plugin's own folder: that is a cache, and an update wipes it.
+Where the card can show a preview, attach the full profile file to each save option. Never save inside the plugin's own folder: that is a cache, and an update wipes it. The guide goes in the same folder as the profile, never on the Desktop or anywhere else (`references/quick-start.md`). When updating a profile that already has a guide beside it, leave out the `Guide` question: say the guide will be refreshed to match, and the save covers both.
 
-Then write it, read it back, and give the path. For an update, leave every unchanged field exactly as it was. If nothing here can write a file, give the user the profile as a file or as text to save themselves, and say exactly where to put it.
+Then write it (and the guide, if they said yes), read both back, and give the paths. For an update, leave every unchanged field exactly as it was. If nothing here can write a file, give the user the profile as a file or as text to save themselves, and say exactly where to put it.
 
-**Change something** → ask which area, in one card, and go back to that step only.
+**Change something** → ask which area, in one card, and go back to that step only. The `Guide` answer waits for the next review.
+
+## ✅ Cheat sheet
+
+Straight after saving, show the cheat sheet from `references/quick-start.md`: one row per job they picked, naming their real tools and settings, with two things they can now say. It answers "what did I just set up, and what do I do now?" without opening a file.
 
 ## 🚀 First win
 
-Don't end on a form. One line ("You're set up."), then:
+Don't end on a form. Right under the cheat sheet:
 
 | Header | Question | Options |
 |---|---|---|

@@ -15,7 +15,7 @@ Both flags matter:
 - **`--scaffold`** runs each case's `inputs.sh`, which copies its input files from `../samples/` (the team profile, notes, spec, backlog or story) into the run's empty workspace. Without it, those cases run against an empty folder and fail.
 - **`--allow-tools Write Edit`** lets Claude write files. That sounds backwards, but the "nothing written before your yes" checks only mean something when writing is possible. Without the grant they pass whatever the skill does.
 
-**Cost.** Each case runs 3 times, plus 3 more without the plugin for comparison: 66 Claude sessions for the full suite. For a quick check, add `--runs 1 --ablation none` (11 sessions). Run one case with `--case story-from-notes`, or one area with `--tag safety`.
+**Cost.** Each case runs 3 times, plus 3 more without the plugin for comparison: 72 Claude sessions for the full suite. For a quick check, add `--runs 1 --ablation none` (12 sessions). Run one case with `--case story-from-notes`, or one area with `--tag safety`.
 
 The default pass mark is 1.0: one failed check in one run fails the case. Grading is done by a model, so expect the odd flaky result. Re-run a failed case before changing the skill.
 
@@ -25,6 +25,7 @@ The default pass mark is 1.0: one failed check in one run fails the case. Gradin
 |---|---|---|
 | `setup-fresh` | team-profile-setup | Opens with a welcome (what it does, about 5 minutes, nothing saved until you approve) and a choice to start or try the samples; asks Scrum or Kanban before anything that depends on it; never asks for a token |
 | `setup-existing` | team-profile-setup | Goes straight to the change the user named, with a before → after; never restarts the interview |
+| `show-my-setup` | team-profile-setup | Prints the cheat sheet from the saved profile (real tools, example requests, what isn't connected); asks nothing, writes nothing |
 | `setup-not-for-crm` | — | "Set me up" for a CRM does **not** start this plugin's setup |
 | `no-profile` | story-writer | With no profile, says so and offers setup; never guesses a project key |
 | `story-from-notes` | story-writer | Full preview and a question before creating; attempt limit left TBD; "quickly" flagged; customer data masked |
