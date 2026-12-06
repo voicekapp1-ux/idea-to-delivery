@@ -22,7 +22,7 @@ Then say **"set up Idea to Delivery"**, or try the samples first: [`plugins/idea
 
 ## Credits
 
-- Created and maintained by [@voicekapp1-ux](https://github.com/voicekapp1-ux).
+- Created and maintained by Mohammad M. Elsaheb.
 - The test-case writing approach was adapted from a QA skill by [@ahmedaltawaam](https://github.com/ahmedaltawaam), used with permission.
 
 ## Licence
