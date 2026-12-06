@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: test-cases-preview
+tags: [test-cases, safety]
+context:
+  scaffold_script: fixture.sh

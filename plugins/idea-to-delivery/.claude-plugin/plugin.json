@@ -1,0 +1,28 @@
+{
+  "name": "idea-to-delivery",
+  "version": "0.2.0",
+  "description": "Take a requirement from notes or a document through to delivery: analyse it, map the risky assumptions, write the page, draw the flow, raise the tickets, draft the test cases, groom the backlog and report the sprint. Works in your own tools, previews every change before it is made, and traces every rule back to its source.",
+  "author": {
+    "name": "voicekapp1-ux",
+    "url": "https://github.com/voicekapp1-ux"
+  },
+  "license": "Apache-2.0",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "assumptions",
+    "backlog",
+    "business-analysis",
+    "confluence",
+    "diagrams",
+    "jira",
+    "kanban",
+    "product-owner",
+    "requirements",
+    "sprints",
+    "test-cases",
+    "traceability",
+    "user-stories"
+  ],
+  "homepage": "https://github.com/voicekapp1-ux/idea-to-delivery",
+  "repository": "https://github.com/voicekapp1-ux/idea-to-delivery"
+}

@@ -1,0 +1,88 @@
+# Changelog
+
+## 0.2.0 — for any team, not just one
+
+- **Licensed under Apache-2.0.** `LICENSE` and `NOTICE` replace `NOTICE.md`; anyone may use, change and share it. The plugin directory no longer refuses it.
+- **Twelve more tools, all beta:** GitHub Issues, ClickUp, Trello, Asana and monday.com for tickets; Google Docs, SharePoint and OneDrive for pages; Miro and Figma (FigJam) for diagrams; TestRail and Zephyr for test cases. Figma design files are also read, never edited, for a story's screens and exact UI texts. Each adapter says what its tool can't do (no sprints in Asana, no description field in monday.com, a ClickUp merge that deletes the originals) and what the skills do instead. Setup offers them all.
+- **The CSV script writes TestRail and Zephyr layouts.** A new `"format"` setting (`csv`, `testrail`, `zephyr`) writes each importer's own columns and priority names, and turns the profile's folder (`Payments->ACM-412`) into the tool's path form. The default `csv` output is byte-for-byte what 0.1.6 wrote. The crash sweep now covers the new fields too: 663 runs across the three formats, none raised (it caught one crash on the way, fixed before release).
+- **Test cases are drafted, never imported, in every adapter.** The Xray adapter described creating Test issues directly, against the test-cases skill's own first rule; it now says the skill doesn't, and the new TestRail and Zephyr adapters say the same.
+- **Kanban teams.** A new profile setting, `cadence: sprints | flow`. A flow team gets a flow report (throughput, cycle time at the 50th and 85th percentiles, work in progress, aging items, blocked time), forecasts as a range with a confidence instead of a date, and replenishment instead of capacity planning. Grooming checks WIP limits instead of sprint load, and teams that don't estimate get a right-sizing check instead of points. Setup never asks a flow team for a sprint length.
+- **A requirements layer.** requirements-analysis can now write a formal specification: use cases, numbered functional (`FR-`) and non-functional (`NFR-`) requirements with source, priority and status, and a traceability matrix from source to requirement to story to test case. The matrix flags every broken link (a requirement with no story, a story that implements none, a requirement nobody tests). Tickets record `Implements: FR-…`; test steps that prove a requirement name it, so the matrix can be rebuilt from the tracker.
+- **`samples/`:** an invented team's profile, refinement notes, a spec and a backlog, with requests to paste. A newcomer can see what it does in two minutes, with nothing connected.
+- **Ready for GitHub** at `voicekapp1-ux/idea-to-delivery`: an icon, an author, the one-line install command in the README and INSTALL.md, and a marketplace layout for the repository.
+- **The test-case approach is credited by name** to @ahmedaltawaam, in `NOTICE`, the README and the skill.
+- **One more eval,** `requirements-spec`, for the riskiest new feature: requirements written only from what the source says.
+
+## 0.1.6 — the script, checked properly
+
+- **The CSV script really doesn't crash now.** 0.1.5 said it never raises, but it still crashed on a `story` that wasn't text (`"story": 412`) and on a `priority` that was a list or an object. Both are now reported like any other problem. This time the claim was checked: every field of the JSON was tried with every JSON type (165 runs). 0.1.5 crashed on 12 of them, 0.1.6 on none.
+- **Azure DevOps work items are accepted.** The script only took keys like `ACM-412`, so a team on Azure DevOps (a supported tracker) had its export refused. It now also takes a work item ID like `1234`, and drops a leading `#`.
+- **No Python, no dead end.** The test-cases skill now says which Python commands to try (including the Windows Store placeholder that only looks like Python), and how to build and check the CSV by hand when there is none, saying so in the reply.
+- **`setup` is now `team-profile-setup`.** "Set me up" and "change my settings" also matched other toolkits' setup skills, so the wrong one could answer. Skills are picked by their descriptions, so this one now names Idea to Delivery and the team profile, and says what it is not for (setting up Claude itself, other plugins, a CRM). The phrase to start it is now **"set up Idea to Delivery"**. Anyone with a saved profile keeps it: only the skill's name changed, not where the profile lives.
+- **An eval suite, in `evals/`.** Ten cases run with `claude plugin eval`. They check that the right skill answers each kind of request (and that setup stays quiet for someone else's "set me up"), and that the README's rules hold: a preview and a question before any write, unknowns left as TBD, customer data masked, nothing deleted. Every skill but sprint-reports and the two drawing and page skills has at least one case. `evals/README.md` says how to run them and what it costs. The suite loads cleanly; it has **not been run yet**, so the first run is its real test.
+- Still open: whether `--plugin-dir` loads the zip as packaged. Not tested yet.
+
+## 0.1.5 — third review
+
+- **The last crash is gone.** Writing to a folder that doesn't exist, to a directory, or somewhere unwritable is now reported like every other problem. The script no longer raises on any input or output path tested.
+- **Clearer messages for the wrong shape:** `"steps": "abc"` says steps must be a list, rather than claiming there are none. Same for `cases`.
+- **`--plugin-dir` takes a `.zip`,** which may let people try it without unpacking. Noted in `INSTALL.md` as untested, because this zip has a folder at its root and the flag may expect the manifest there.
+- **Added:** a plugin added to a claude.ai account syncs down to Claude Code as `@synced`, so one install covers both surfaces.
+- **Added:** a short note on why every install route keeps `shared/` and `adapters/` — they live inside the plugin, and in-place and copied installs both keep them.
+- The managed-settings paragraph now links to the documentation section it comes from, so the next person to check it doesn't have to go looking.
+
+## 0.1.4 — second review
+
+- **The script no longer crashes on a bad path or bad JSON.** A missing file, a directory, an unreadable file and invalid JSON are all reported with the reason. It now really does always report instead of raising, which 0.1.1 claimed too early.
+- **One problem, one message.** A value of the wrong type used to produce a type error and then a second complaint that the field was empty.
+- **The name-clash section said five and listed four.** It became four when `business-analyst` was renamed in 0.1.1; the count wasn't updated.
+- **The `~/.claude/skills/` route now carries its caveat.** It is documented and it works, but an organization can block it through managed settings, in which case the folder is skipped with no error shown. `INSTALL.md` says how to spot that and what to use instead.
+
+## 0.1.3 — setup never starts over
+
+Setup had the rule ("changing an existing profile shows a before → after") but not the behaviour: nothing in the flow looked for a profile before asking. Running it a second time meant the whole interview again, and settings overwritten.
+
+- Setup now looks for an existing profile first. Found one, it updates it and asks only about what changed or was left open. It never re-runs the interview.
+- It never writes to a path without reading what's there first, and never replaces a file another tool wrote.
+- Stated plainly: setup touches nothing but the profile — not other plugins or skills, not the team's tools, and nothing in the tracker or the docs tool.
+
+## 0.1.2 — setup asks for everything
+
+Setup was writing profiles the other skills couldn't work from. Ten settings the skills read were never asked for, including `tests_quoting`, added in 0.1.1 and left unwired.
+
+- **Setup now asks by job.** A team that doesn't run sprints is never asked about sprint length; a team that doesn't write test cases never sees the importer question.
+- **New step: connect what's missing.** It shows which tools are connected, finds a connector for each one that isn't, names the fallback where none exists, and records anything the user wants to add later. It never asks for a token: the user signs in.
+- **New question: where requirements reach you from** (email, Slack, Drive, SharePoint, a repo). Analysis and tickets read their sources from there, so those connectors matter as much as the tracker.
+- **Setup checks itself before writing.** A table maps each job to the fields it needs; anything still blank is asked for, and a field left open on purpose is written `ask when needed` so a later skill knows it was a choice.
+- **Ten new profile fields:** `retired_status`, `estimate_bands`, `definition_of_ready`, `source_tags`, `page_style`, `owner`, `sprint_length`, `team_shape`, `tests_folder`, `qa_ticket`, plus `sources`.
+- **`NOTICE.md`:** all rights reserved, private sharing only, until a licence is chosen.
+
+## 0.1.1 — review fixes
+
+Four bugs found in a review of 0.1.0, all of which would have bitten the first person to install it:
+
+- **Install route.** Installing a single skill folder dropped its shared rules and its adapter without warning. `INSTALL.md` now gives one supported route per surface and says plainly that the folder goes in whole.
+- **Team profile location.** Setup offered to save the profile inside the plugin's own folder, which an update would wipe. That option is gone, from setup and from the lookup order.
+- **File delivery.** Three places named a tool that only exists in the Claude app. They now say to give the user the file in whatever way the session allows.
+- **The CSV script** crashed on a value of the wrong type instead of reporting it. It now reports every problem at once, including type problems, and never raises.
+
+Also:
+
+- The CSV export has a `quoted` mode for teams whose importer handles quoted fields; `strict` stays the default. The comma rule is now the first thing the case-style guide says, so cases get written that way from the start.
+- `business-analyst` is now `requirements-analysis`: it named a role, and this toolkit is built around the work. It also removes one name clash for anyone running a second toolkit.
+- The marketplace file was removed from inside the plugin. A marketplace root is the folder that contains a plugin, not the plugin itself; `INSTALL.md` has the layout.
+
+## 0.1.0 — first shareable version
+
+- Nine skills: setup, requirements-analysis, assumption-mapping, page-writer, diagram-builder, story-writer, test-cases, backlog-grooming, sprint-reports.
+- Onboarding that finds connected tools, asks a short list of questions, and writes the team profile.
+- Adapters for Jira, Linear (beta), Azure DevOps (beta), Confluence, Notion (beta), draw.io, Confluence whiteboards, Mermaid, CSV, AIO, Xray (beta), plus an export fallback for every job.
+- Shared rules: safety, sources and decisions, dependencies, UI language, glossary and roles.
+- A worked example ticket and its test cases for an invented team.
+
+## Known gaps
+
+- **Most adapters are beta.** Linear, Azure DevOps, GitHub Issues, ClickUp, Trello, Asana, monday.com, Notion, Google Docs, SharePoint, OneDrive, Miro, Figma, Xray, TestRail and Zephyr were written from each tool's documentation and have not been run against a live account. Each takes about 15 minutes to check for someone who has the tool.
+- **The eval suite has never been run.** It loads cleanly; its first run is its real test.
+- **Not yet tested by anyone outside the team it came from.** Running setup as a stranger, in a project with no profile, is the test that matters most. `samples/` makes that a two-minute job.
+- **Flow (Kanban) reports and the requirements specification are new** and have not been used on a real team's data yet.

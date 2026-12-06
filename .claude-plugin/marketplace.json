@@ -1,0 +1,19 @@
+{
+  "name": "idea-to-delivery",
+  "owner": {
+    "name": "voicekapp1-ux",
+    "url": "https://github.com/voicekapp1-ux"
+  },
+  "metadata": {
+    "description": "A requirements-to-delivery toolkit for business analysts and product owners."
+  },
+  "plugins": [
+    {
+      "name": "idea-to-delivery",
+      "source": "./plugins/idea-to-delivery",
+      "description": "Take a requirement from notes or a document through to delivery: analysis, assumptions, pages, diagrams, tickets, test cases, grooming and delivery reports. Previews every change before it is made.",
+      "license": "Apache-2.0",
+      "category": "productivity"
+    }
+  ]
+}
