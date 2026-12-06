@@ -1,30 +1,105 @@
-# Idea to Delivery
+<p align="center">
+  <img src="plugins/idea-to-delivery/assets/icon.png" alt="Idea to Delivery" width="120">
+</p>
 
-A Claude Code plugin for business analysts and product owners. It takes a requirement from notes or a document through to delivery: analysis, assumptions, requirement pages, diagrams, tickets, test cases, backlog grooming and delivery reports, in the tools your team already uses.
+<h1 align="center">Idea to Delivery</h1>
 
-Every change is previewed and waits for your yes. Nothing is invented: what isn't in a source is a gap or a question. Nothing is deleted.
+<p align="center">
+  <strong>From a messy requirement to tickets, tests and a sprint report, without anything made up along the way.</strong>
+</p>
 
-## Install
+<p align="center">
+  <img src="https://img.shields.io/badge/version-0.2.0-2f6fde" alt="Version 0.2.0">
+  <img src="https://img.shields.io/badge/Claude%20Code-plugin-d97757" alt="Claude Code plugin">
+  <img src="https://img.shields.io/badge/skills-9-58cc8c" alt="9 skills">
+  <img src="https://img.shields.io/badge/tools-23-94b6e6" alt="23 tools">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-Apache%202.0-162e54" alt="Apache 2.0 licence"></a>
+</p>
 
-In Claude Code:
+---
+
+A [Claude Code](https://claude.com/claude-code) plugin for **business analysts, product owners**, and anyone doing both jobs. Give it meeting notes, a spec, a contract or a backlog, and it does the work in between: analyses it, finds what's missing, writes the pages, draws the flows, raises the tickets, drafts the test cases, grooms the backlog and reports on delivery.
+
+It works **in the tools your team already uses**: Jira, Confluence, GitHub, ClickUp, Notion, Figma and more. With nothing connected, you get the same results as files to paste or import.
+
+```
+📥 sources → 🔍 analysis → 🎯 assumptions → 📄 page → 🗺️ diagram → 🎫 tickets → ✅ test cases → 🧹 grooming → 📊 delivery report
+```
+
+## ✨ Why it's different
+
+| | |
+|---|---|
+| 👀 **Preview before every change** | Every ticket, page or file is shown in full first, and nothing is written until you say yes. A reply that also asks for a change isn't a yes. |
+| 🚫 **Nothing invented** | No made-up rules, numbers, people or legal positions. What isn't in a source becomes `TBD` and a question for the right person. |
+| 🔗 **Every rule traced to its source** | Each finding cites its page, clause or decision. Requirements trace through to the ticket and the test that proves them. |
+| 🗄️ **Nothing deleted** | Tickets are retired and pages marked as replaced, so the history stays. |
+| 🔒 **Personal data masked** | Names, phones, emails and IDs pasted from logs or support tickets are masked before they reach a ticket or page. |
+| 🌍 **Any language, including right-to-left** | Specs in one language, screens in another (Arabic, Hebrew…), with every UI text copied exactly. |
+
+## 🧰 The skills
+
+| | Skill | What it does |
+|---|---|---|
+| ⚙️ | **team-profile-setup** | Finds your connected tools, asks a short list of questions, and writes the one file that holds your team's settings |
+| 🔍 | **requirements-analysis** | Process maps, gap analysis, coverage checks, contracts and regulations broken into system requirements, use cases, numbered requirements and a traceability matrix |
+| 🎯 | **assumption-mapping** | Ranks the beliefs a plan rests on by risk, and designs the cheapest check for each before the team builds on them |
+| 📄 | **page-writer** | Requirement pages, hubs, decision logs, gap analyses and API pages, saved as drafts and published only when you say |
+| 🗺️ | **diagram-builder** | Process flows, swimlanes, lifecycles and architecture diagrams, in one consistent style |
+| 🎫 | **story-writer** | Tickets in your template, on the right board, with estimates, links and quality checks; splits, updates and comment replies |
+| ✅ | **test-cases** | Base manual test cases traced to every acceptance criterion, exported as a CSV your test tool imports |
+| 🧹 | **backlog-grooming** | Sprint-readiness against your Definition of Ready; stale, duplicate and oversized items; the refinement agenda |
+| 📊 | **sprint-reports** | Sprint reports and capacity planning, or flow reports and forecasts for Kanban teams; retros with tracked actions |
+
+Each skill does one job and hands the next step to the skill that owns it.
+
+## 🔌 Works with
+
+| Job | Tools |
+|---|---|
+| 🎫 Tickets | Jira · Linear · Azure DevOps · GitHub Issues · ClickUp · Trello · Asana · monday.com |
+| 📄 Pages | Confluence · Notion · Google Docs · SharePoint · OneDrive |
+| 🗺️ Diagrams | draw.io · Confluence whiteboards · Miro · Figma (FigJam) · Mermaid |
+| ✅ Test cases | CSV · AIO · Xray · TestRail · Zephyr |
+| 📥 Sources | Email · Slack or Teams · Google Drive · SharePoint · OneDrive · Figma designs · a repo · pasted text |
+
+Jira, Confluence, draw.io, Confluence whiteboards, CSV and AIO have been used on live accounts; the rest are marked **beta** and say so when something doesn't match. **No tool connected?** Everything still works, and the output arrives as markdown or CSV.
+
+## 🚀 Get started
+
+**1. Install** in Claude Code:
 
 ```
 /plugin install idea-to-delivery --marketplace voicekapp1-ux/idea-to-delivery
 ```
 
-Then say **"set up Idea to Delivery"**, or try the samples first: [`plugins/idea-to-delivery/samples/`](plugins/idea-to-delivery/samples/) works with nothing connected.
+**2. Try it in two minutes** with the [samples](plugins/idea-to-delivery/samples/): an invented team's notes, spec and backlog, with requests to paste. Nothing needs to be connected.
 
-## More
+**3. Set it up for your team:** say **"set up Idea to Delivery"**. It takes about five minutes.
 
-- What it does, the skills and the tools it supports: [plugin README](plugins/idea-to-delivery/README.md)
-- Other ways to install: [INSTALL.md](plugins/idea-to-delivery/INSTALL.md)
-- What changed: [CHANGELOG.md](plugins/idea-to-delivery/CHANGELOG.md)
+Then try:
 
-## Credits
+> 💬 "Here are my notes from the refinement call. Draft a ticket."
+>
+> 💬 "Run a gap analysis on this spec."
+>
+> 💬 "Groom the backlog and tell me what's sprint-ready."
+>
+> 💬 "Write the test cases for ACM-412."
+
+## 📚 More
+
+- 📖 [Plugin README](plugins/idea-to-delivery/README.md): how it's laid out, and the rules it will not break
+- 🛠️ [INSTALL.md](plugins/idea-to-delivery/INSTALL.md): other ways to install, including the Claude app
+- 🔌 [Adapters](plugins/idea-to-delivery/adapters/README.md): how each tool is used, and how to add your own
+- 🧪 [Evals](plugins/idea-to-delivery/evals/README.md): the checks that the right skill answers and the rules hold
+- 📝 [CHANGELOG.md](plugins/idea-to-delivery/CHANGELOG.md): what changed
+
+## 🙏 Credits
 
 - Created and maintained by Mohammad M. Elsaheb.
 - The test-case writing approach was adapted from a QA skill by [@ahmedaltawaam](https://github.com/ahmedaltawaam), used with permission.
 
-## Licence
+## 📜 Licence
 
 [Apache License 2.0](LICENSE). See [NOTICE](plugins/idea-to-delivery/NOTICE) for attribution.
