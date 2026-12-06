@@ -27,14 +27,14 @@ Change anything with "update my team profile"; see this again with "show my setu
 
 | Job | Icon | Requests (pick two; use the cadence's version where there are two) |
 |---|---|---|
-| Analysis | 🔍 | "Run a gap analysis on <document>" · "Map this process" · "Write the requirements spec for <feature>" |
+| Analysis | 🔍 | "Run a gap analysis on <document>" · "Write the requirements spec for <feature>" · "Summarise this meeting and list the actions" |
 | Assumptions | 🎯 | "What are we assuming with <feature>?" · "De-risk this before we build" |
 | Pages | 📄 | "Make a page for this in <docs tool>" · "Add a decision to the log" |
 | Diagrams | 🗺️ | "Draw the <process> flow" · "Make a swimlane for <process>" |
 | Tickets | 🎫 | "Draft a ticket from these notes" · "Split <KEY>" · "Update <KEY>" |
 | Test cases | ✅ | "Write the test cases for <KEY>" · "Convert these test cases" |
 | Grooming | 🧹 | Scrum: "What's sprint-ready?" · Kanban: "What's ready to pull?" · Both: "Prepare refinement" |
-| Delivery reports | 📊 | Scrum: "How did the sprint go?" · "Plan capacity for next sprint". Kanban: "Flow report" · "When will these be done?" |
+| Delivery reports | 📊 | Scrum: "How did the sprint go?" · "Write the release notes for this sprint". Kanban: "Flow report" · "Release notes for everything done since <date>" |
 
 ## The guide file (only when the user says yes)
 

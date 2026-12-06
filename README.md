@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.2.5-2f6fde" alt="Version 0.2.5">
+  <img src="https://img.shields.io/badge/version-0.3.0-2f6fde" alt="Version 0.3.0">
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-d97757" alt="Claude Code plugin">
-  <img src="https://img.shields.io/badge/skills-9-58cc8c" alt="9 skills">
+  <img src="https://img.shields.io/badge/skills-11-58cc8c" alt="11 skills">
   <img src="https://img.shields.io/badge/tools-24-94b6e6" alt="24 tools">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-Apache%202.0-162e54" alt="Apache 2.0 licence"></a>
 </p>
@@ -23,7 +23,7 @@ A [Claude Code](https://claude.com/claude-code) plugin for **business analysts, 
 It works **in the tools your team already uses**: Jira, Confluence, GitHub, ClickUp, Notion, Obsidian, Figma and more. With nothing connected, you get the same results as files to paste or import.
 
 ```
-📥 sources → 🔍 analysis → 🎯 assumptions → 📄 page → 🗺️ diagram → 🎫 tickets → ✅ test cases → 🧹 grooming → 📊 delivery report
+📥 sources → 🗒️ meeting notes → 🔍 analysis → 🎯 assumptions → 📄 page → 🗺️ diagram → 🎫 tickets → ✅ test cases → 🧹 grooming → 📊 delivery report → 📣 release notes
 ```
 
 ## ✨ Why it's different
@@ -44,6 +44,7 @@ It works **in the tools your team already uses**: Jira, Confluence, GitHub, Clic
 | | Skill | What it does |
 |---|---|---|
 | ⚙️ | **team-profile-setup** | Finds your connected tools, asks a short list of questions, and writes the one file that holds your team's settings |
+| 🗒️ | **meeting-notes** | Turns a transcript or rough notes into decisions, open questions by owner and actions, with nothing guessed, and hands each to the skill that owns it |
 | 🔍 | **requirements-analysis** | Process maps, gap analysis, coverage checks, contracts and regulations broken into system requirements, use cases, numbered requirements and a traceability matrix |
 | 🎯 | **assumption-mapping** | Ranks the beliefs a plan rests on by risk, and designs the cheapest check for each before the team builds on them |
 | 📄 | **page-writer** | Requirement pages, hubs, decision logs, gap analyses and API pages, saved as drafts and published only when you say |
@@ -52,6 +53,7 @@ It works **in the tools your team already uses**: Jira, Confluence, GitHub, Clic
 | ✅ | **test-cases** | Base manual test cases traced to every acceptance criterion, exported as a CSV your test tool imports |
 | 🧹 | **backlog-grooming** | Sprint-readiness against your Definition of Ready; stale, duplicate and oversized items; the refinement agenda |
 | 📊 | **sprint-reports** | Sprint reports and capacity planning, or flow reports and forecasts for Kanban teams; retros with tracked actions |
+| 📣 | **release-notes** | Release notes for customers and a stakeholder update from the tickets that actually shipped, with retired, untested and unproven work listed apart and every line traced to its ticket |
 
 Each skill does one job and hands the next step to the skill that owns it.
 
@@ -81,6 +83,8 @@ Jira, Confluence, draw.io, Confluence whiteboards, CSV and AIO have been used on
 
 Then try:
 
+> 💬 "Here's the transcript from today's refinement call. What did we decide?"
+>
 > 💬 "Here are my notes from the refinement call. Draft a ticket."
 >
 > 💬 "Run a gap analysis on this spec."

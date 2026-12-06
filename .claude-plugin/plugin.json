@@ -1,7 +1,7 @@
 {
   "name": "idea-to-delivery",
-  "version": "0.2.5",
-  "description": "Take a requirement from notes or a document through to delivery: analyse it, map the risky assumptions, write the page, draw the flow, raise the tickets, draft the test cases, groom the backlog and report the sprint. Works in your own tools, previews every change before it is made, and traces every rule back to its source.",
+  "version": "0.3.0",
+  "description": "Take a requirement from meeting notes or a document through to delivery: capture decisions and actions, analyse it, map the risky assumptions, write the page, draw the flow, raise the tickets, draft the test cases, groom the backlog, report the sprint and write the release notes. Works in your own tools, previews every change before it is made, and traces every rule back to its source.",
   "author": {
     "name": "Mohammad M. Elsaheb",
     "url": "https://github.com/voicekapp1-ux"
@@ -16,7 +16,9 @@
     "diagrams",
     "jira",
     "kanban",
+    "meeting-notes",
     "product-owner",
+    "release-notes",
     "requirements",
     "sprints",
     "test-cases",

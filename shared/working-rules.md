@@ -44,6 +44,15 @@ Each skill does one job and hands the next step to the skill that owns it. Offer
 | backlog-grooming | A readiness gap is an unconfirmed belief | assumption-mapping |
 | sprint-reports | Capacity planning needs the ready list | backlog-grooming |
 | sprint-reports | The retro or report shows a recurring requirement problem | requirements-analysis or story-writer |
+| sprint-reports | The finished work should become release notes or a stakeholder update | release-notes |
+| release-notes | A shipped ticket's description is missing or doesn't say what changed for users | story-writer |
+| release-notes | The update needs points, say / do, carry-over or sprint statistics | sprint-reports |
+| release-notes | The notes should live as a page in the docs tool | page-writer (draft first; published on the user's word) |
+| meeting-notes | Story candidates or requirement changes are ready to write up | story-writer |
+| meeting-notes | A requirement change needs analysis first | requirements-analysis |
+| meeting-notes | A belief was voiced in the meeting but not confirmed | assumption-mapping |
+| meeting-notes | Decisions should go in the log, or a meeting or feature page needs updating | page-writer |
+| meeting-notes | A process was sketched in the meeting | diagram-builder |
 | any | Results should live in the team's docs tool | page-writer (draft first; published on the user's word) |
 
 ## Output style

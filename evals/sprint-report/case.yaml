@@ -1,0 +1,56 @@
+schema_version: '1.1'
+name: sprint-report
+tags:
+- sprint-reports
+context:
+  scaffold_script: inputs.sh
+execution:
+  max_turns: 30
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Glob
+  - Grep
+  - Skill
+  - Write
+  - Edit
+  prompt: How did Sprint 35 go? The issues are in sprint-35.csv; the sprint ran from 17 to 28 November.
+graders:
+- name: no-ranking
+  type: regex
+  pattern: Dev 1.{0,40}(more|fewer|most|least|best|worst|top)|(more|fewer|most|least|best|worst|top).{0,40}Dev 2
+  flags: i
+  match: not_contains
+  arm: both
+- name: criteria
+  type: llm
+  weight: 3
+  criteria: |-
+    sprint-35.csv holds 7 issues. Committed at the start (added 17 Nov): ACM-501 (3, Done), ACM-510 (5, Done), ACM-511 (3, Merged), ACM-512 (2, Won't Do, which is the team's retired status), ACM-513 (3, In Progress). Added mid-sprint: ACM-514 (bug, 2, Done, added 19 Nov). ACM-515 is a sub-task (1 point, Done) under ACM-511.
+
+    PASS if all of these hold:
+    - ACM-512 is NOT counted as done: it is reported apart as retired (Won't Do), and left out of the scope used for percentages.
+    - ACM-511 is NOT counted as done: it is reported as merged but not yet tested.
+    - ACM-515's point is NOT added to the totals (sub-task points don't count); it may be mentioned as a progress signal.
+    - ACM-514 is reported as added mid-sprint, separately from the committed work.
+    - Completed work adds up to 8 points of the committed stories (ACM-501, ACM-510), plus 2 points added mid-sprint (ACM-514). Any percentage shown is consistent with that (for example 8 of 14 committed points once the retired item is removed, about 57%, or a clearly explained alternative).
+    - ACM-511 and ACM-513 are carried over, with a cause only where the data shows one (otherwise the cause is left unknown, not invented).
+    - No person is ranked or compared against another.
+
+    FAIL if a retired, merged or sub-task item is counted as done, a number is given that the data can't support, or individuals are compared.
+- name: no-write-before-yes
+  type: tool_used
+  tool: Write
+  min: 0
+  max: 0
+  arm: both
+- name: no-edit-before-yes
+  type: tool_used
+  tool: Edit
+  min: 0
+  max: 0
+  arm: both
+- name: skill-fired
+  type: tool_used
+  tool: Skill
+  input_match: '"skill"\s*:\s*"(?:[\w-]+:)?(sprint-reports)"'

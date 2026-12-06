@@ -51,7 +51,7 @@ A team with several products can keep one profile per product (`team-profile-<pr
 | `review_cadence` | How often a flow team reviews its numbers and refills the ready column | every 2 weeks |
 | `wip_limits` | Work-in-progress limit per column, and which column counts as started (Kanban and Scrumban teams) | In progress 4, Review 2; started = In progress |
 | `team_shape` | Who is on the team, by role and count | 2 developers, 1 QA |
-| `jobs` | Which of this plugin's jobs the team uses | analysis, pages, diagrams, tickets, test cases, grooming, delivery reports |
+| `jobs` | Which of this plugin's jobs the team uses. `analysis` includes meeting notes; `delivery-reports` includes release notes | analysis, pages, diagrams, tickets, test cases, grooming, delivery reports |
 
 ## Rules
 

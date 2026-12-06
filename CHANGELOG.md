@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.0 — meeting notes, release notes, and a lighter setup
+
+- **New skill: meeting-notes.** Turns a transcript or rough notes into a short summary, decisions (who made them, the words said, the line they came from), open questions grouped by who must answer, actions with owners and dates only where they were said, requirement changes, assumptions and parked topics, then hands each to the skill that owns it. A decision counts as decided only when its owner made it in the meeting; otherwise it's proposed. Nothing is guessed: "owner: not named", "due: not said". Words that look misheard are flagged, never corrected.
+- **New skill: release-notes.** Turns the tickets that actually shipped into customer notes (New, Improved, Fixed, in plain words) and a stakeholder update. Retired, merged-but-untested, unproven and unfinished work is listed apart with its reason, never dropped silently. Feature flags and release dates are asked, never assumed. Security fixes are held until their owner agrees the wording. Nothing is posted or sent by the skill.
+- **Setup is lighter.** Its main instructions went from 20.7 KB to 8.8 KB: each card's exact questions and options moved to `skills/team-profile-setup/references/cards.md`, read as each step comes up. The flow, the safety rules and where the profile may be saved stay in the main file.
+- **Setup asks who owns business and scope decisions,** next to platform, legal and technical, so meeting notes can name the owner of each decision.
+- **Eight more evals (19 in all).** sprint-reports, page-writer and diagram-builder now have cases, so every skill is covered: the sprint report must not count a retired ticket, a merged-but-untested one or a sub-task's points as done; the page must stay a draft; the diagram must mark undecided paths TBD. Meeting notes and release notes each get a behaviour case, and a case that checks they stay quiet when they shouldn't start (an agenda; a changelog from git commits).
+- **`samples/sprint-35.csv`:** one sprint with the classic counting traps, used by the sprint-report and release-notes evals and ready to try.
+
 ## 0.2.5 — Obsidian
 
 - **Obsidian** for pages and as a source of notes (beta). Notes are plain markdown, so the page templates fit as they are, and Mermaid diagrams draw inside the note with no plugin. Works through an Obsidian connector or straight on the vault folder. The adapter carries the traps found in real vaults: a write overwrites an existing note without warning (so it always reads first), patched properties can come back as quoted text (so it re-reads), and settings under `.obsidian/` are never touched. Setup asks whether the vault is personal or shared, since a personal vault's pages aren't visible to the team.
@@ -120,4 +129,4 @@ Also:
 - **Most adapters are beta.** Linear, Azure DevOps, GitHub Issues, ClickUp, Trello, Asana, monday.com, Notion, Google Docs, SharePoint, OneDrive, Obsidian, Miro, Figma, Xray, TestRail and Zephyr were written from each tool's documentation and have not been run against a live account. Each takes about 15 minutes to check for someone who has the tool.
 - **The eval suite has never been run.** It loads cleanly; its first run is its real test.
 - **Not yet tested by anyone outside the team it came from.** Running setup as a stranger, in a project with no profile, is the test that matters most. `samples/` makes that a two-minute job.
-- **Flow (Kanban) reports and the requirements specification are new** and have not been used on a real team's data yet.
+- **Flow (Kanban) reports, the requirements specification, meeting notes and release notes are new** and have not been used on a real team's data yet.
