@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.2 — one folder, one README
+
+- **The repository is the plugin.** It used to hold a marketplace at the top and the plugin one folder down, in `plugins/idea-to-delivery/`, with a README in each. The marketplace file now sits next to `plugin.json` in `.claude-plugin/` and lists the plugin at `./`, so everything lives at the top of the repository. The install line is unchanged. Checked before the move: the official validator passes it, and a test install had all nine skills, the shared rules and the adapters.
+- **One README.** The plugin's own README is merged into the front page: the folder guide is new there, and two rules that only the inner README had ("only what you asked", "decisions go to their owner") joined the list of what makes it different.
+- **One `LICENSE`, one `.gitignore`.** Both had a second copy.
+- **`INSTALL.md` corrected.** It said a marketplace must sit outside the plugin it lists. It doesn't: this repository is both. The section now explains how to install a fork, or list this plugin in an organisation's own marketplace by its GitHub repository.
+
 ## 0.2.1 — setup asks how you work; fewer files
 
 - **Setup asks Scrum, Kanban or Scrumban first.** It used to ask only inside the delivery-reports questions, so a team that didn't pick that job was never asked, though the answer also decides estimates, where new tickets go and what grooming checks. Now it opens setup, a table shows what each answer changes, and the later questions follow from it: sprint length only for Scrum and Scrumban, WIP limits only for Kanban and Scrumban, and the estimates default to match. With a tracker connected, setup reads the board type (a Jira Scrum or Kanban board, Linear cycles, Azure DevOps iterations) and asks only if it disagrees with the answer. Scrumban teams get sprint reports plus the WIP and aging-items checks.

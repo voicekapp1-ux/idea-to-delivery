@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="plugins/idea-to-delivery/assets/icon.png" alt="Idea to Delivery" width="120">
+  <img src="assets/icon.png" alt="Idea to Delivery" width="120">
 </p>
 
 <h1 align="center">Idea to Delivery</h1>
@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.2.1-2f6fde" alt="Version 0.2.1">
+  <img src="https://img.shields.io/badge/version-0.2.2-2f6fde" alt="Version 0.2.2">
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-d97757" alt="Claude Code plugin">
   <img src="https://img.shields.io/badge/skills-9-58cc8c" alt="9 skills">
   <img src="https://img.shields.io/badge/tools-23-94b6e6" alt="23 tools">
@@ -33,8 +33,10 @@ It works **in the tools your team already uses**: Jira, Confluence, GitHub, Clic
 | 👀 **Preview before every change** | Every ticket, page or file is shown in full first, and nothing is written until you say yes. A reply that also asks for a change isn't a yes. |
 | 🚫 **Nothing invented** | No made-up rules, numbers, people or legal positions. What isn't in a source becomes `TBD` and a question for the right person. |
 | 🔗 **Every rule traced to its source** | Each finding cites its page, clause or decision. Requirements trace through to the ticket and the test that proves them. |
+| 🎯 **Only what you asked** | Anything else that would change, another ticket or page, is listed in the preview and confirmed with the rest. Never a side effect. |
 | 🗄️ **Nothing deleted** | Tickets are retired and pages marked as replaced, so the history stays. |
 | 🔒 **Personal data masked** | Names, phones, emails and IDs pasted from logs or support tickets are masked before they reach a ticket or page. |
+| 🧭 **Decisions go to their owner** | Platform, legal and technical calls go to the person who owns them, with a drafted question. It never answers for them. |
 | 🌍 **Any language, including right-to-left** | Specs in one language, screens in another (Arabic, Hebrew…), with every UI text copied exactly. |
 
 ## 🧰 The skills
@@ -73,7 +75,7 @@ Jira, Confluence, draw.io, Confluence whiteboards, CSV and AIO have been used on
 /plugin install idea-to-delivery --marketplace voicekapp1-ux/idea-to-delivery
 ```
 
-**2. Try it in two minutes** with the [samples](plugins/idea-to-delivery/samples/): an invented team's notes, spec and backlog, with requests to paste. Nothing needs to be connected.
+**2. Try it in two minutes** with the [samples](samples/): an invented team's notes, spec and backlog, with requests to paste. Nothing needs to be connected.
 
 **3. Set it up for your team:** say **"set up Idea to Delivery"**. It takes about five minutes.
 
@@ -87,13 +89,28 @@ Then try:
 >
 > 💬 "Write the test cases for ACM-412."
 
+## 📁 How it's laid out
+
+```
+.claude-plugin/   the plugin manifest, and the marketplace file that makes this repo installable
+skills/           one folder per skill: SKILL.md, plus references read only when a task needs them
+shared/           the rules every skill follows, and the blank team profile
+adapters/         how each job is done in each tool, and what that tool cannot do
+samples/          an invented team to try it on, and a finished ticket and its test cases
+evals/            checks that the right skill answers and the rules above hold
+assets/           the icon
+```
+
+Nothing team-specific belongs in a skill. If you find yourself editing a skill to fit your team, the setting probably belongs in your team profile.
+
+Install the **whole plugin**, never a single skill from it: every skill reads `shared/` and its tool adapter through relative paths, and on its own it loses both without saying so.
+
 ## 📚 More
 
-- 📖 [Plugin README](plugins/idea-to-delivery/README.md): how it's laid out, and the rules it will not break
-- 🛠️ [INSTALL.md](plugins/idea-to-delivery/INSTALL.md): other ways to install, including the Claude app
-- 🔌 [Adapters](plugins/idea-to-delivery/adapters/README.md): how each tool is used, and how to add your own
-- 🧪 [Evals](plugins/idea-to-delivery/evals/README.md): the checks that the right skill answers and the rules hold
-- 📝 [CHANGELOG.md](plugins/idea-to-delivery/CHANGELOG.md): what changed
+- 🛠️ [INSTALL.md](INSTALL.md): other ways to install, including the Claude app
+- 🔌 [Adapters](adapters/README.md): how each tool is used, and how to add your own
+- 🧪 [Evals](evals/README.md): the checks that the right skill answers and the rules hold
+- 📝 [CHANGELOG.md](CHANGELOG.md): what changed
 
 ## 🙏 Credits
 
@@ -102,4 +119,4 @@ Then try:
 
 ## 📜 Licence
 
-[Apache License 2.0](LICENSE). See [NOTICE](plugins/idea-to-delivery/NOTICE) for attribution.
+[Apache License 2.0](LICENSE). See [NOTICE](NOTICE) for attribution.

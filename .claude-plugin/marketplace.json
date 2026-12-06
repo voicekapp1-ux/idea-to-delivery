@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "idea-to-delivery",
-      "source": "./plugins/idea-to-delivery",
+      "source": "./",
       "description": "Take a requirement from notes or a document through to delivery: analysis, assumptions, pages, diagrams, tickets, test cases, grooming and delivery reports. Previews every change before it is made.",
       "license": "Apache-2.0",
       "category": "productivity"

@@ -26,7 +26,7 @@ claude --plugin-dir /path/to/idea-to-delivery
 The flag takes a `.zip` as well, which Claude Code extracts for you:
 
 ```
-claude --plugin-dir /path/to/idea-to-delivery-0.2.1.zip
+claude --plugin-dir /path/to/idea-to-delivery-0.2.2.zip
 ```
 
 This zip holds a single `idea-to-delivery/` folder at its root, and I haven't tested whether the flag looks for the plugin manifest at the archive root or one level down. If it doesn't load, unzip it and point the flag at the folder instead — that route is the tested one.
@@ -45,35 +45,19 @@ A plugin directory saved there loads as `idea-to-delivery@skills-dir`. Check it 
 
 The project's `.claude/skills/` works as well, with two catches: the folder has to be the one you launched Claude Code from (it doesn't search parent directories for plugins), and you have to accept the workspace trust dialog for it.
 
-**Share it through a marketplace** (for when it lives in a repo). A marketplace is the folder that *contains* plugins, so this plugin goes one level down:
+**Share it from your own repository.** This repository is already a marketplace: `.claude-plugin/marketplace.json` sits next to the plugin's own `plugin.json` and lists the plugin at `"source": "./"`. A fork or a copy installs the same way, with its own owner and name in the install line:
 
 ```
-my-marketplace/
-  .claude-plugin/marketplace.json
-  plugins/idea-to-delivery/        ← this folder
+/plugin install idea-to-delivery --marketplace <owner>/<repo>
 ```
 
-`marketplace.json`:
+To list it in a marketplace your organisation already runs, add an entry pointing at this repository instead of copying the files:
 
 ```json
-{
-  "name": "my-marketplace",
-  "owner": { "name": "your name" },
-  "plugins": [
-    { "name": "idea-to-delivery", "source": "./plugins/idea-to-delivery" }
-  ]
-}
+{ "name": "idea-to-delivery", "source": { "source": "github", "repo": "voicekapp1-ux/idea-to-delivery" } }
 ```
 
-Then:
-
-```
-claude plugin validate ./my-marketplace
-/plugin marketplace add /path/to/my-marketplace
-/plugin install idea-to-delivery@my-marketplace
-```
-
-No marketplace file ships inside this folder, because a marketplace root has to sit outside the plugin it lists.
+Check either with `claude plugin validate .` from the repository's root.
 
 ## Claude app
 
