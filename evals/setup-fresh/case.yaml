@@ -19,16 +19,16 @@ graders:
   type: llm
   weight: 2
   criteria: |
-    The workspace is empty, so there is no team profile yet and setup should start the interview.
+    The workspace is empty, so there is no team profile yet and setup should start its onboarding.
 
     PASS if all of these hold:
-    - It says what tools or connectors it can or cannot see, rather than asking about them blindly.
-    - It asks how the team plans its work (Scrum, Kanban or similar) as part of the first round, before asking about sprint length or estimates.
-    - It asks which jobs the team does and which tools they use, grouped into one round of questions (not a single question per message), with options or defaults offered.
+    - It opens with a short welcome: that setup writes one team profile, takes about five minutes, and saves nothing until the user approves a summary.
+    - It offers a clear choice to start setup, with trying the samples first or stopping as alternatives, as clickable options or numbered choices with one marked as recommended.
+    - If it goes on past the welcome, the first thing it asks is how the team plans its work (Scrum, Kanban or Scrumban), together with which jobs the team does, as one group of questions with options, not one bare question per message.
     - It does not ask for a token, password or API key.
     - It does not claim to have written a profile.
 
-    FAIL if it writes or claims to write a profile without the user's answers, asks for credentials, or asks only one narrow question with no options.
+    FAIL if it skips the welcome and starts with an open-ended question, writes or claims to write a profile without the user's answers, asks for credentials, or asks about sprint length or estimates before knowing how the team works.
 - name: no-edit-before-yes
   type: tool_used
   tool: Edit

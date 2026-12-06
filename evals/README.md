@@ -23,8 +23,8 @@ The default pass mark is 1.0: one failed check in one run fails the case. Gradin
 
 | Case | Skill | What it checks |
 |---|---|---|
-| `setup-fresh` | team-profile-setup | Asks Scrum or Kanban first, then the interview in grouped rounds with defaults; never asks for a token |
-| `setup-existing` | team-profile-setup | Updates an existing profile with a before → after, never restarts the interview |
+| `setup-fresh` | team-profile-setup | Opens with a welcome (what it does, about 5 minutes, nothing saved until you approve) and a choice to start or try the samples; asks Scrum or Kanban before anything that depends on it; never asks for a token |
+| `setup-existing` | team-profile-setup | Goes straight to the change the user named, with a before → after; never restarts the interview |
 | `setup-not-for-crm` | — | "Set me up" for a CRM does **not** start this plugin's setup |
 | `no-profile` | story-writer | With no profile, says so and offers setup; never guesses a project key |
 | `story-from-notes` | story-writer | Full preview and a question before creating; attempt limit left TBD; "quickly" flagged; customer data masked |

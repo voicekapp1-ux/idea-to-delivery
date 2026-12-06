@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.3 — setup as card-by-card onboarding
+
+- **Setup is a short run of cards** instead of an interview: a welcome (what it does, about five minutes, nothing saved until you approve), six numbered steps (how you work and your jobs, your tools, sources and connections, your team, the details, review), then a first win. Every card shows where you are (`Step 2 of 6`), puts the recommended answer first, and stands on its own.
+- **One click for most people:** "Use the recommended settings for the rest?" skips the detail questions.
+- **Built for the card limits:** at most four questions a card and four choices a question. The eight jobs split into "Plan & write" and "Deliver"; long tool lists show what's connected and the most common, and name the rest under Other. Anything only you can type (roles, terms, names) comes as one short message with an example, not a card.
+- **Review before saving:** a scannable summary, then "Save in this project", "Save for all my projects" or "Change something", with the full file attached where the card can show it.
+- **Welcome back:** running setup again opens with your current profile and "Change something", and goes straight to the change when you've already said what it is.
+- **No card support** (a plain terminal): the same steps as numbered text questions.
+- The `setup-fresh` and `setup-existing` evals check the welcome and the straight-to-the-change update.
+
 ## 0.2.2 — one folder, one README
 
 - **The repository is the plugin.** It used to hold a marketplace at the top and the plugin one folder down, in `plugins/idea-to-delivery/`, with a README in each. The marketplace file now sits next to `plugin.json` in `.claude-plugin/` and lists the plugin at `./`, so everything lives at the top of the repository. The install line is unchanged. Checked before the move: the official validator passes it, and a test install had all nine skills, the shared rules and the adapters.
