@@ -122,7 +122,7 @@ One question per job family the picked jobs need, all on one card: tickets (Tick
 | Header | Question | Usual options (connected ones first) | Fallback, always last |
 |---|---|---|---|
 | `Tickets` | Where do your tickets live? | Jira · GitHub Issues · Azure DevOps | **None yet (export)**; also supported: Linear, ClickUp, Trello, Asana, monday.com |
-| `Pages` | Where do requirement pages live? | Confluence · Google Docs · SharePoint | **None yet (export)**; also supported: Notion, OneDrive |
+| `Pages` | Where do requirement pages live? | Confluence · Google Docs · SharePoint | **None yet (export)**; also supported: Notion, OneDrive, Obsidian |
 | `Diagrams` | Where should diagrams go? | draw.io · Miro · Figma (FigJam) | **Mermaid (no tool needed)**; also supported: Confluence whiteboards |
 | `Test cases` | Where do test cases get imported? | CSV / spreadsheet · TestRail · Zephyr | **We don't write them**; also supported: AIO, Xray |
 
@@ -134,7 +134,7 @@ The fallback never blocks anything: with `export`, tickets and pages arrive as f
 |---|---|---|
 | `Sources` | Where do requirements usually reach you from? | Email · Slack or Teams · Shared files (Google Drive, SharePoint, OneDrive) · Figma designs |
 
-(Other covers a repo, or attachments and paste.) This matters as much as the tracker: analysis and tickets read their sources from here.
+(Other covers an Obsidian vault, a repo, or attachments and paste. For an Obsidian vault, ask whether it's personal or shared with the team: `../../adapters/docs/obsidian.md`.) This matters as much as the tracker: analysis and tickets read their sources from here.
 
 **Then show where things stand**, plainly:
 

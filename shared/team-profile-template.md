@@ -10,10 +10,10 @@ tickets: jira | linear | azure-devops | github-issues | clickup | trello | asana
 tickets_project: <project key or workspace>
 tickets_boards:
   - <board name>: <how it picks issues: a label, a team field, or "all">
-docs: confluence | notion | google-docs | sharepoint | onedrive | export
+docs: confluence | notion | google-docs | sharepoint | onedrive | obsidian | export
 docs_space: <space, database or folder>
 sources:                          # where requirements reach you from
-  - <email | slack | drive | sharepoint | onedrive | figma | repo | attachments>: connected | not connected yet
+  - <email | slack | drive | sharepoint | onedrive | obsidian | figma | repo | attachments>: connected | not connected yet
 diagrams: drawio | confluence-whiteboard | miro | figma | mermaid
 tests: csv | aio | xray | testrail | zephyr
 tests_quoting: strict | quoted   # quoted only after testing your importer

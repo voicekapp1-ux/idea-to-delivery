@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.5 — Obsidian
+
+- **Obsidian** for pages and as a source of notes (beta). Notes are plain markdown, so the page templates fit as they are, and Mermaid diagrams draw inside the note with no plugin. Works through an Obsidian connector or straight on the vault folder. The adapter carries the traps found in real vaults: a write overwrites an existing note without warning (so it always reads first), patched properties can come back as quoted text (so it re-reads), and settings under `.obsidian/` are never touched. Setup asks whether the vault is personal or shared, since a personal vault's pages aren't visible to the team.
+
 ## 0.2.4 — a cheat sheet when setup is done
 
 - **A cheat sheet when you're done:** right after saving, a table of what you set up (your real tools, board and way of working) and what you can now say ("Draft a ticket from these notes", "What's sprint-ready?"), with a line for anything not connected yet. Say **"show my setup"** any time to see it again.
@@ -113,7 +117,7 @@ Also:
 
 ## Known gaps
 
-- **Most adapters are beta.** Linear, Azure DevOps, GitHub Issues, ClickUp, Trello, Asana, monday.com, Notion, Google Docs, SharePoint, OneDrive, Miro, Figma, Xray, TestRail and Zephyr were written from each tool's documentation and have not been run against a live account. Each takes about 15 minutes to check for someone who has the tool.
+- **Most adapters are beta.** Linear, Azure DevOps, GitHub Issues, ClickUp, Trello, Asana, monday.com, Notion, Google Docs, SharePoint, OneDrive, Obsidian, Miro, Figma, Xray, TestRail and Zephyr were written from each tool's documentation and have not been run against a live account. Each takes about 15 minutes to check for someone who has the tool.
 - **The eval suite has never been run.** It loads cleanly; its first run is its real test.
 - **Not yet tested by anyone outside the team it came from.** Running setup as a stranger, in a project with no profile, is the test that matters most. `samples/` makes that a two-minute job.
 - **Flow (Kanban) reports and the requirements specification are new** and have not been used on a real team's data yet.

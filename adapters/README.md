@@ -11,7 +11,7 @@ The profile's `tickets`, `docs`, `diagrams` and `tests` name which adapter each 
 | Job | Adapters here | Tested |
 |---|---|---|
 | Tickets | `tickets/jira.md`, `tickets/linear.md`, `tickets/azure-devops.md`, `tickets/github-issues.md`, `tickets/clickup.md`, `tickets/trello.md`, `tickets/asana.md`, `tickets/monday.md`, `tickets/export.md` | Jira |
-| Docs | `docs/confluence.md`, `docs/notion.md`, `docs/google-docs.md`, `docs/sharepoint.md`, `docs/onedrive.md`, `docs/export.md` | Confluence |
+| Docs | `docs/confluence.md`, `docs/notion.md`, `docs/google-docs.md`, `docs/sharepoint.md`, `docs/onedrive.md`, `docs/obsidian.md`, `docs/export.md` | Confluence |
 | Diagrams | `diagrams/drawio.md`, `diagrams/confluence-whiteboard.md`, `diagrams/miro.md`, `diagrams/figma.md`, `diagrams/mermaid.md` | draw.io, whiteboards |
 | Test cases | `tests/csv.md`, `tests/aio.md`, `tests/xray.md`, `tests/testrail.md`, `tests/zephyr.md` | CSV, AIO |
 

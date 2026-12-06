@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.2.4-2f6fde" alt="Version 0.2.4">
+  <img src="https://img.shields.io/badge/version-0.2.5-2f6fde" alt="Version 0.2.5">
   <img src="https://img.shields.io/badge/Claude%20Code-plugin-d97757" alt="Claude Code plugin">
   <img src="https://img.shields.io/badge/skills-9-58cc8c" alt="9 skills">
-  <img src="https://img.shields.io/badge/tools-23-94b6e6" alt="23 tools">
+  <img src="https://img.shields.io/badge/tools-24-94b6e6" alt="24 tools">
   <a href="LICENSE"><img src="https://img.shields.io/badge/licence-Apache%202.0-162e54" alt="Apache 2.0 licence"></a>
 </p>
 
@@ -20,7 +20,7 @@
 
 A [Claude Code](https://claude.com/claude-code) plugin for **business analysts, product owners**, and anyone doing both jobs. Give it meeting notes, a spec, a contract or a backlog, and it does the work in between: analyses it, finds what's missing, writes the pages, draws the flows, raises the tickets, drafts the test cases, grooms the backlog and reports on delivery.
 
-It works **in the tools your team already uses**: Jira, Confluence, GitHub, ClickUp, Notion, Figma and more. With nothing connected, you get the same results as files to paste or import.
+It works **in the tools your team already uses**: Jira, Confluence, GitHub, ClickUp, Notion, Obsidian, Figma and more. With nothing connected, you get the same results as files to paste or import.
 
 ```
 📥 sources → 🔍 analysis → 🎯 assumptions → 📄 page → 🗺️ diagram → 🎫 tickets → ✅ test cases → 🧹 grooming → 📊 delivery report
@@ -60,10 +60,10 @@ Each skill does one job and hands the next step to the skill that owns it.
 | Job | Tools |
 |---|---|
 | 🎫 Tickets | Jira · Linear · Azure DevOps · GitHub Issues · ClickUp · Trello · Asana · monday.com |
-| 📄 Pages | Confluence · Notion · Google Docs · SharePoint · OneDrive |
+| 📄 Pages | Confluence · Notion · Google Docs · SharePoint · OneDrive · Obsidian |
 | 🗺️ Diagrams | draw.io · Confluence whiteboards · Miro · Figma (FigJam) · Mermaid |
 | ✅ Test cases | CSV · AIO · Xray · TestRail · Zephyr |
-| 📥 Sources | Email · Slack or Teams · Google Drive · SharePoint · OneDrive · Figma designs · a repo · pasted text |
+| 📥 Sources | Email · Slack or Teams · Google Drive · SharePoint · OneDrive · Obsidian notes · Figma designs · a repo · pasted text |
 
 Jira, Confluence, draw.io, Confluence whiteboards, CSV and AIO have been used on live accounts; the rest are marked **beta** and say so when something doesn't match. **No tool connected?** Everything still works, and the output arrives as markdown or CSV.
 
