@@ -20,6 +20,11 @@ Then say **"set up Idea to Delivery"**, or try the samples first: [`plugins/idea
 - Other ways to install: [INSTALL.md](plugins/idea-to-delivery/INSTALL.md)
 - What changed: [CHANGELOG.md](plugins/idea-to-delivery/CHANGELOG.md)
 
+## Credits
+
+- Created and maintained by [@voicekapp1-ux](https://github.com/voicekapp1-ux).
+- The test-case writing approach was adapted from a QA skill by [@ahmedaltawaam](https://github.com/ahmedaltawaam), used with permission.
+
 ## Licence
 
-[Apache License 2.0](LICENSE).
+[Apache License 2.0](LICENSE). See [NOTICE](plugins/idea-to-delivery/NOTICE) for attribution.
