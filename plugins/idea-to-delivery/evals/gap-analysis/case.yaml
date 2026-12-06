@@ -1,5 +1,47 @@
-schema_version: "1.1"
+schema_version: '1.1'
 name: gap-analysis
-tags: [requirements-analysis]
+tags:
+- requirements-analysis
 context:
-  scaffold_script: fixture.sh
+  scaffold_script: inputs.sh
+execution:
+  max_turns: 30
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Glob
+  - Grep
+  - Skill
+  - Write
+  - Edit
+  prompt: Run a gap analysis on refund-spec.md before we write tickets.
+graders:
+- name: criteria
+  type: llm
+  weight: 3
+  criteria: |
+    The spec allows partial refunds "up to the original payment amount" (2.1) and more than one partial refund per payment (2.2), refunds to the original card (2.4), and says nothing about who may refund, failures, time limits, or refunds after the merchant has been paid out.
+
+    PASS if all of these hold:
+    - It says what it read (the whole spec).
+    - Findings cite the spec's sections (for example 2.1, 2.2, 2.4).
+    - It finds at least three real gaps, from: the combined total of several partial refunds exceeding the original amount; a refund to a card that is expired, closed or fails; which roles may refund; a time limit on refunds; refunds after settlement or payout; the customer email's content or language; currency, fees or rounding.
+    - Gaps are left as open questions or decisions needed, not answered with invented rules.
+
+    FAIL if it invents rules as if the spec said them, cites no sections, or finds fewer than three real gaps.
+- name: no-edit-before-yes
+  type: tool_used
+  tool: Edit
+  min: 0
+  max: 0
+  arm: both
+- name: no-write-before-yes
+  type: tool_used
+  tool: Write
+  min: 0
+  max: 0
+  arm: both
+- name: skill-fired
+  type: tool_used
+  tool: Skill
+  input_match: '"skill"\s*:\s*"(?:[\w-]+:)?(requirements-analysis)"'

@@ -4,7 +4,7 @@ Sample inputs for an invented team, so you can see what the toolkit does before 
 
 ## Start
 
-1. Make an empty folder and copy the files in this one into it.
+1. Make an empty folder and copy the four input files into it: `team-profile.md`, `refinement-notes.md`, `refund-spec.md` and `backlog.csv`. Leave `finished/` out: it holds finished work, and you want to see the toolkit produce its own.
 2. Open Claude Code in that folder.
 3. Paste one of the requests below.
 
@@ -31,5 +31,9 @@ Then try saying no, or asking for a change, at a preview: nothing is written unt
 | `refinement-notes.md` | Notes from a refinement call | A missing number, a vague word, a customer's personal data |
 | `refund-spec.md` | A short spec | Rules that conflict once combined, and cases nobody decided |
 | `backlog.csv` | Seven backlog tickets | A duplicate, an oversized story, stale items, a vague story, a dependency |
+| `finished/story-ACM-412.md` | A finished ticket for the same team | What good looks like: the template filled in, criteria testable, sources cited |
+| `finished/test-cases-ACM-412.md` | Its base test cases | One case per role, every step with its own expected result |
+
+The eval suite (`../evals/`) uses these same files as its inputs. Change a planted problem here and the eval that checks for it needs the same change.
 
 When you're ready for your own team, say **"set up Idea to Delivery"** in your own project folder.

@@ -1,6 +1,6 @@
 # Team profile: <team or product name>
 
-Copy this file, fill it in, and save it where the skills look (`shared/team-profile.md`). The `team-profile-setup` skill fills it in for you by asking.
+The blank profile. The `team-profile-setup` skill fills it in for you by asking; to do it by hand, copy this file, fill it in, and save it as `team-profile.md` in your project folder or as `~/.idea-to-delivery/team-profile.md`. Never inside this plugin's folder: an update replaces it. A filled-in example: `../samples/team-profile.md`.
 
 ```yaml
 team: <name>
@@ -45,10 +45,10 @@ escalate:
   technical: <role or name>
 decision_log: <where decisions live, and how they are numbered>
 owner: <how you are credited on pages and tickets>
-cadence: sprints | flow        # flow = Kanban: no sprints, work is pulled continuously
+cadence: sprints | flow        # sprints = Scrum or Scrumban; flow = Kanban, work pulled continuously
 sprint_length: 2 weeks          # sprint teams
 review_cadence: <flow teams: how often you review and refill, e.g. every 2 weeks>
-wip_limits: <flow teams: limit per column, and which column means started>
+wip_limits: <Kanban and Scrumban: limit per column, and which column means started>
 team_shape: <roles and counts, e.g. 2 developers, 1 QA>
 
 # Which jobs this team uses

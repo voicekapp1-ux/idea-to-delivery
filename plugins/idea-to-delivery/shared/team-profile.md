@@ -9,7 +9,7 @@ Look in this order, and use the first one found:
 1. `./team-profile.md` or `./.idea-to-delivery/team-profile.md` in the folder you are working in
 2. `~/.idea-to-delivery/team-profile.md`
 
-**Never inside this plugin's own folder.** An installed plugin lives in a cache that is replaced when the plugin updates, so a profile kept there is lost on the next update, usually without anyone noticing. `profiles/` here holds the blank template and the example only.
+**Never inside this plugin's own folder.** An installed plugin lives in a cache that is replaced when the plugin updates, so a profile kept there is lost on the next update, usually without anyone noticing. This folder holds only the blank template, `team-profile-template.md`.
 
 None found → say so in one line and run the `team-profile-setup` skill. Never guess a project key, a board or a template.
 
@@ -46,10 +46,10 @@ A team with several products can keep one profile per product (`team-profile-<pr
 | `source_tags` | The tags the team puts on rules to show where they came from | `[Contract]`, `[Legal]`, `[Docs]`, `[Decided n]` |
 | `page_style` | A house page style to keep instead of the built-in templates | built-in |
 | `owner` | How the user is credited as owner on pages and tickets | their name or handle |
-| `cadence` | `sprints`, or `flow` for a Kanban team that pulls work continuously | `sprints` |
+| `cadence` | `sprints` (Scrum, Scrumban) or `flow` (Kanban: work is pulled continuously) | `sprints` |
 | `sprint_length` | How long a sprint runs (sprint teams) | 2 weeks |
 | `review_cadence` | How often a flow team reviews its numbers and refills the ready column | every 2 weeks |
-| `wip_limits` | A flow team's work-in-progress limit per column, and which column counts as started | In progress 4, Review 2; started = In progress |
+| `wip_limits` | Work-in-progress limit per column, and which column counts as started (Kanban and Scrumban teams) | In progress 4, Review 2; started = In progress |
 | `team_shape` | Who is on the team, by role and count | 2 developers, 1 QA |
 | `jobs` | Which of this plugin's jobs the team uses | analysis, pages, diagrams, tickets, test cases, grooming, delivery reports |
 

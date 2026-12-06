@@ -17,7 +17,7 @@ The case-writing approach was adapted from a QA skill by @ahmedaltawaam (https:/
 | Roles to cover, product terms | `../../shared/glossary-and-roles.md` |
 | The story or screens have UI texts in another language | `../../shared/ui-language.md` |
 | Checking cases against pages and decisions | `../../shared/sources-and-decisions.md` |
-| What finished cases look like | `../../examples/test-cases-ACM-412.md` |
+| What finished cases look like | `../../samples/finished/test-cases-ACM-412.md` |
 
 ## Hard rules
 

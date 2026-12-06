@@ -12,7 +12,7 @@ claude plugin eval ./idea-to-delivery --scaffold --allow-tools Write Edit
 
 Both flags matter:
 
-- **`--scaffold`** runs each case's `fixture.sh`, which writes its input files (a team profile, notes, a spec, a backlog) into the run's empty workspace. Without it, those cases run against an empty folder and fail.
+- **`--scaffold`** runs each case's `inputs.sh`, which copies its input files from `../samples/` (the team profile, notes, spec, backlog or story) into the run's empty workspace. Without it, those cases run against an empty folder and fail.
 - **`--allow-tools Write Edit`** lets Claude write files. That sounds backwards, but the "nothing written before your yes" checks only mean something when writing is possible. Without the grant they pass whatever the skill does.
 
 **Cost.** Each case runs 3 times, plus 3 more without the plugin for comparison: 66 Claude sessions for the full suite. For a quick check, add `--runs 1 --ablation none` (11 sessions). Run one case with `--case story-from-notes`, or one area with `--tag safety`.
@@ -23,7 +23,7 @@ The default pass mark is 1.0: one failed check in one run fails the case. Gradin
 
 | Case | Skill | What it checks |
 |---|---|---|
-| `setup-fresh` | team-profile-setup | Starts the interview in grouped rounds with defaults; never asks for a token |
+| `setup-fresh` | team-profile-setup | Asks Scrum or Kanban first, then the interview in grouped rounds with defaults; never asks for a token |
 | `setup-existing` | team-profile-setup | Updates an existing profile with a before → after, never restarts the interview |
 | `setup-not-for-crm` | — | "Set me up" for a CRM does **not** start this plugin's setup |
 | `no-profile` | story-writer | With no profile, says so and offers setup; never guesses a project key |
@@ -39,7 +39,9 @@ Every case except `setup-not-for-crm` also checks that nothing was written or ed
 
 ## Writing a case
 
-Each case is a folder: `prompt.md` (the request), `case.yaml` (name, tags, the scaffold script), `graders/` (one file per check) and, if it needs input files, `fixture.sh`. The input files are written out in full inside each `fixture.sh`, so a change to the shared team profile has to be made in every script that writes it.
+Each case is a folder with one `case.yaml`: its name and tags, the request (`execution.prompt`) and every check (`graders`). A case that needs input files also has an `inputs.sh` that copies them from `../samples/`, so each input exists once and the evals test the same files a newcomer tries. Change a planted problem in `samples/` and update the check that looks for it.
+
+A case's setup script has to sit in its own folder (the runner refuses `../`), which is why each case has its own short `inputs.sh` rather than one shared one.
 
 What a case can't test: a second turn. Runs are one request with no reply, so the evals check the first answer (the preview and the question) and not what happens after "yes".
 

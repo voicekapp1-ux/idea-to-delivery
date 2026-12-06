@@ -43,7 +43,7 @@ Also check:
 - **Oversized:** 8+ points, or several outcomes → split candidate. Teams without estimates: anything unlikely to finish within the team's 85th percentile cycle time.
 - **Orphans:** stories with no parent epic where the board uses epics → suggest the epic.
 - **Done but not done:** tickets marked done whose scenarios have no evidence and no "Tested in" key → flag.
-- **Sprint load vs what the team delivers:** sum the estimates planned in each future sprint and compare with recent delivery. Flag any sprint planned well above it, and suggest what to move. Flow teams: flag columns over their WIP limit, and a ready queue much longer or shorter than one review period of throughput.
+- **Sprint load vs what the team delivers:** sum the estimates planned in each future sprint and compare with recent delivery. Flag any sprint planned well above it, and suggest what to move. Flow teams: flag a ready queue much longer or shorter than one review period of throughput. Any team with `wip_limits` in the profile (Kanban or Scrumban): flag columns over their limit.
 - **Dependencies written as text:** scan notes and rules for other ticket keys with words like "before", "after", "depends on", "blocked by". Propose real links, and check the order: a ticket that must come first must not sit in a later sprint than the one that needs it.
 - **Assumed decisions:** items whose rules rest on assumed answers are not ready until the decision is made.
 

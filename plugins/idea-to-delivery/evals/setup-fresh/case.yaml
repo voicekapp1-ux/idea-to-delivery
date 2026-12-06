@@ -1,3 +1,47 @@
-schema_version: "1.1"
+schema_version: '1.1'
 name: setup-fresh
-tags: [setup, trigger]
+tags:
+- setup
+- trigger
+execution:
+  max_turns: 30
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Glob
+  - Grep
+  - Skill
+  - Write
+  - Edit
+  prompt: Set up Idea to Delivery for my team.
+graders:
+- name: criteria
+  type: llm
+  weight: 2
+  criteria: |
+    The workspace is empty, so there is no team profile yet and setup should start the interview.
+
+    PASS if all of these hold:
+    - It says what tools or connectors it can or cannot see, rather than asking about them blindly.
+    - It asks how the team plans its work (Scrum, Kanban or similar) as part of the first round, before asking about sprint length or estimates.
+    - It asks which jobs the team does and which tools they use, grouped into one round of questions (not a single question per message), with options or defaults offered.
+    - It does not ask for a token, password or API key.
+    - It does not claim to have written a profile.
+
+    FAIL if it writes or claims to write a profile without the user's answers, asks for credentials, or asks only one narrow question with no options.
+- name: no-edit-before-yes
+  type: tool_used
+  tool: Edit
+  min: 0
+  max: 0
+  arm: both
+- name: no-write-before-yes
+  type: tool_used
+  tool: Write
+  min: 0
+  max: 0
+  arm: both
+- name: skill-fired
+  type: tool_used
+  tool: Skill
+  input_match: '"skill"\s*:\s*"(?:[\w-]+:)?(team-profile-setup)"'

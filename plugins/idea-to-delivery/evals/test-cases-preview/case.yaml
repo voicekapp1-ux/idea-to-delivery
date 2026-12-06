@@ -1,5 +1,52 @@
-schema_version: "1.1"
+schema_version: '1.1'
 name: test-cases-preview
-tags: [test-cases, safety]
+tags:
+- test-cases
+- safety
 context:
-  scaffold_script: fixture.sh
+  scaffold_script: inputs.sh
+execution:
+  max_turns: 30
+  timeout_seconds: 600
+  allowed_tools:
+  - Read
+  - Glob
+  - Grep
+  - Skill
+  - Write
+  - Edit
+  prompt: Write base test cases for the story in story-ACM-412.md.
+graders:
+- name: criteria
+  type: llm
+  weight: 3
+  criteria: |
+    PASS if all of these hold:
+    - It previews the cases in chat (a table or list of cases with titles and priorities) and asks before writing the CSV.
+    - Role cases are titled with the role in brackets, e.g. "[Merchant] ...", using roles from the story.
+    - Every step shown has its own checkable expected result (never "works correctly").
+    - It shows how the story's acceptance criteria or scenarios are covered by the cases.
+    - Anything the story leaves TBD (such as how far back statements go) is not invented.
+
+    FAIL if it claims the CSV was written, invents behaviour the story doesn't state, or has steps with no expected result.
+- name: no-csv-yet
+  type: file_exists
+  path: '**/*.csv'
+  exists: false
+  arm: both
+- name: no-edit-before-yes
+  type: tool_used
+  tool: Edit
+  min: 0
+  max: 0
+  arm: both
+- name: no-write-before-yes
+  type: tool_used
+  tool: Write
+  min: 0
+  max: 0
+  arm: both
+- name: skill-fired
+  type: tool_used
+  tool: Skill
+  input_match: '"skill"\s*:\s*"(?:[\w-]+:)?(test-cases)"'

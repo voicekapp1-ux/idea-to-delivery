@@ -21,7 +21,7 @@ Reports on and plans the team's delivery using only real data from the tracker: 
 
 Ask once per report, and don't assume it from last time: who is on the team, the sprint length (or, for a flow team, the review period and WIP limits), and which fields the team plans with. Record the stable parts in the profile.
 
-**Sprints or flow.** Read the profile's `cadence`. A flow team has no sprint to report on: use `references/flow.md` for the report and for planning, and never ask it for a sprint length or a commitment. The retro works the same for both; a flow team holds it every review period.
+**Sprints or flow.** Read the profile's `cadence`. A flow team has no sprint to report on: use `references/flow.md` for the report and for planning, and never ask it for a sprint length or a commitment. A Scrumban team (`cadence: sprints` with `wip_limits`) gets the sprint report plus the work-in-progress and aging-items sections of `references/flow.md`. The retro works the same for both; a flow team holds it every review period.
 
 ## Getting the data
 

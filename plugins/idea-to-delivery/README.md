@@ -83,9 +83,7 @@ Figma design files are also read (never edited) for a story's screens and exact 
 skills/      one folder per skill; SKILL.md plus references read only when needed
 shared/      the rules every skill follows: safety, sources, dependencies, UI language, roles
 adapters/    how each job is done in each tool, and what that tool cannot do
-profiles/    the template for your team profile, and a filled-in example
-examples/    a finished ticket and its test cases, for an invented team
-samples/     inputs to try it on in two minutes, with nothing connected
+samples/     an invented team to try it on in two minutes, and a finished ticket and its test cases
 evals/       checks that the right skill answers and the rules below hold; see evals/README.md
 ```
 

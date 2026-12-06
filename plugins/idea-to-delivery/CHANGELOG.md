@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 — setup asks how you work; fewer files
+
+- **Setup asks Scrum, Kanban or Scrumban first.** It used to ask only inside the delivery-reports questions, so a team that didn't pick that job was never asked, though the answer also decides estimates, where new tickets go and what grooming checks. Now it opens setup, a table shows what each answer changes, and the later questions follow from it: sprint length only for Scrum and Scrumban, WIP limits only for Kanban and Scrumban, and the estimates default to match. With a tracker connected, setup reads the board type (a Jira Scrum or Kanban board, Linear cycles, Azure DevOps iterations) and asks only if it disagrees with the answer. Scrumban teams get sprint reports plus the WIP and aging-items checks.
+- **The eval suite went from 75 files to 21.** Each case is now one `case.yaml` holding its request and all its checks, instead of five or six files, 20 of them identical. The inputs are no longer copied into eight scripts: a short `inputs.sh` per case copies them from `samples/`, so each input exists once and the evals test the same files a newcomer tries. `setup-fresh` now also checks that setup asks how the team works first.
+- **Fewer folders.** `examples/` moved into `samples/finished/`, next to the inputs it came from. The blank profile moved to `shared/team-profile-template.md`, and the second example profile is gone (`samples/team-profile.md` is the example). Eight top-level folders became six.
+- **Fixed:** the profile template told you to save it "where the skills look (`shared/team-profile.md`)", which read like an instruction to save inside the plugin, where an update wipes it. It now says where to save it, and where not. Setup also sent unknown tools to the wrong step number.
+- `PUBLISHING.md` removed from the repository: its steps are done.
+
 ## 0.2.0 — for any team, not just one
 
 - **Licensed under Apache-2.0.** `LICENSE` and `NOTICE` replace `NOTICE.md`; anyone may use, change and share it. The plugin directory no longer refuses it.

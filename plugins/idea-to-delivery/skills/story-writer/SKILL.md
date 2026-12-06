@@ -26,7 +26,7 @@ Paths below are relative to this skill's folder. Read a file only when the step 
 | Roles, product terms | `../../shared/glossary-and-roles.md` |
 | The ticket comes from a page or cites decisions | `../../shared/sources-and-decisions.md` |
 | The ticket touches sign-in, accounts, sessions, notifications, payments, or another team's service | `../../shared/dependencies.md` |
-| What a finished ticket looks like | `../../examples/story-ACM-412.md` |
+| What a finished ticket looks like | `../../samples/finished/story-ACM-412.md` |
 
 ## Hard rules (every run)
 
