@@ -4,10 +4,10 @@ Checks that the right skill answers, and that the rules in the README hold: prev
 
 ## Run them
 
-From the folder that holds this plugin:
+From the repository's root (a clone of this plugin):
 
 ```
-claude plugin eval ./idea-to-delivery --scaffold --allow-tools Write Edit
+claude plugin eval . --scaffold --allow-tools Write Edit
 ```
 
 Both flags matter:

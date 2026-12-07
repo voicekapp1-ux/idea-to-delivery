@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+Documentation and repository only: no skill, rule or adapter changed, so the plugin's version stays 0.3.1.
+
+- **A rewritten README:** project status (what is tested and what is beta), requirements, update and uninstall, the team profile, data and privacy, troubleshooting, security and trademarks. The supported-tools table shows tested and beta tools apart.
+- **A rewritten CONTRIBUTING.md:** local testing with `--plugin-dir`, validation, how to test a beta adapter, an adapter checklist, rules for the CSV script, a pull request checklist, and release steps.
+- **Community files:** `SECURITY.md`, a code of conduct, issue templates for bugs and beta-adapter test reports, and a pull request template.
+- **Removed `fz.csv` and `fz.json`,** scratch files from the CSV script's crash tests that were committed by mistake in 0.3.1.
+- `INSTALL.md` written in a neutral voice; the eval commands run from the repository's root.
+
 ## 0.3.1 — tidied and hardened
 
 A three-part review read every skill, shared rule, adapter, sample and eval against each other. No new features: the same plugin, saying the same thing everywhere.
@@ -25,7 +35,7 @@ A three-part review read every skill, shared rule, adapter, sample and eval agai
 - The CSV script accepts ClickUp, Trello, Asana, monday.com and GitHub ticket IDs. The crash sweep still raises nothing (663 runs), and the CSV output is unchanged.
 - draw.io and Confluence whiteboards fall back to Mermaid with no connector.
 - The samples no longer contradict each other: the finished sprint has QA evidence and deployment dates, and the backlog sits in later sprints. A new `samples/story-ACM-507.md` gives the test-case eval a story with no worked answer to copy.
-- **Fixed:** the requirements-spec eval could never pass (a regex in double quotes turned `\b` into a backspace). Two other eval patterns could match correct output; both are tighter. The setup evals share one tag.
+- **Fixed:** the requirements-spec eval could never have passed (a regex in double quotes turned `\b` into a backspace). The review found it by reading the case; the suite itself has still not been run. Two other eval patterns could match correct output; both are tighter. The setup evals share one tag.
 - The finished example story names who agreed its 10-second limit, and its test cases follow the current title rules.
 
 ## 0.3.0 — meeting notes, release notes, and a lighter setup

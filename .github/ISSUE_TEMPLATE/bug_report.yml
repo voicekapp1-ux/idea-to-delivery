@@ -1,0 +1,50 @@
+name: Bug report
+description: Something didn't work, or a skill broke one of the plugin's rules.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Remove any real names, customer data or company content before you post. Use invented examples, like the ones in `samples/`.
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      description: Which skill answered, for example story-writer or test-cases.
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: The tool involved (for example Jira, Confluence) or "export" if nothing was connected.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: The plugin version (from `/plugin`) and Claude Code version (`claude --version`).
+    validations:
+      required: true
+  - type: textarea
+    id: asked
+    attributes:
+      label: What you asked for
+    validations:
+      required: true
+  - type: textarea
+    id: got
+    attributes:
+      label: What you got, and what you expected
+    validations:
+      required: true
+  - type: dropdown
+    id: rule
+    attributes:
+      label: Did it break one of the plugin's rules?
+      options:
+        - "No"
+        - Wrote something without a preview or a yes
+        - Invented a rule, number, person or link
+        - Changed something I didn't ask about
+        - Deleted something
+        - Left personal data unmasked
+        - Answered a decision that belongs to someone else

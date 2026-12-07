@@ -12,3 +12,6 @@ Thumbs.db
 # Your own team profile (keep it out of commits)
 /team-profile*.md
 /.idea-to-delivery/
+
+# Scratch files from local test runs
+/fz.*

@@ -1,0 +1,39 @@
+name: Beta adapter test report
+description: You ran a beta adapter against a real account. Tell us what matched and what didn't.
+labels: [adapter-test]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you. This is one of the most useful contributions. Use a test project, and remove any real data before you post.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool, and plan or version
+      description: For example "ClickUp, Business plan" or "Zephyr Scale Cloud".
+    validations:
+      required: true
+  - type: input
+    id: adapter
+    attributes:
+      label: Adapter file
+      description: For example adapters/tickets/clickup.md
+    validations:
+      required: true
+  - type: textarea
+    id: requests
+    attributes:
+      label: Requests you ran
+      description: The requests from samples/README.md, or your own.
+    validations:
+      required: true
+  - type: textarea
+    id: matched
+    attributes:
+      label: What matched the adapter
+  - type: textarea
+    id: mismatched
+    attributes:
+      label: What didn't match
+      description: Field names, missing fields, errors, anything the adapter said that wasn't true.
+    validations:
+      required: true

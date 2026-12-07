@@ -4,7 +4,7 @@
 
 ## Claude Code
 
-**Install it from GitHub** — one line, on Claude Code 2.1.275 or later:
+**Install it from GitHub.** One line, on Claude Code 2.1.275 or later:
 
 ```
 /plugin install idea-to-delivery --marketplace voicekapp1-ux/idea-to-delivery
@@ -17,21 +17,15 @@ On an older Claude Code, add the marketplace first, then install:
 /plugin install idea-to-delivery@idea-to-delivery
 ```
 
-**Try it first, without installing** — loads it for one session:
+**Try it first, without installing.** This loads it for one session:
 
 ```
 claude --plugin-dir /path/to/idea-to-delivery
 ```
 
-The flag takes a `.zip` as well, which Claude Code extracts for you:
+From a downloaded zip, unzip it first and point the flag at the `idea-to-delivery` folder inside. The flag also accepts a `.zip` directly, but that route has not been tested with this plugin's zip, which holds the folder one level down.
 
-```
-claude --plugin-dir /path/to/idea-to-delivery-0.3.1.zip
-```
-
-This zip holds a single `idea-to-delivery/` folder at its root, and I haven't tested whether the flag looks for the plugin manifest at the archive root or one level down. If it doesn't load, unzip it and point the flag at the folder instead — that route is the tested one.
-
-**Install it for yourself** — unzip the folder into your skills directory, keeping `.claude-plugin/plugin.json` inside it:
+**Install it for yourself.** Unzip the folder into your skills directory, keeping `.claude-plugin/plugin.json` inside it:
 
 ```
 ~/.claude/skills/idea-to-delivery/
